@@ -6,7 +6,7 @@
 - Last reviewed: 2026-11-22
 - Phone: (619) 429-7700 | Address: 707 Palm Ave, Imperial Beach, CA 91932
 
-Welcoming New & Current Medicare Patients · Medicare Annual Enrollment Oct 15 – Dec 7
+Welcoming New & Current Medicare Patients
 
 BOARD-CERTIFIED INTERNAL MEDICINE · TRUSTED & COMPASSIONATE CARE FOR MEDICARE SENIORS
 

@@ -7,7 +7,7 @@
 - Última revisión: 2026-11-22
 - Teléfono: (619) 429-7700 | Dirección: 707 Palm Ave, Imperial Beach, CA 91932
 
-Damos la bienvenida a pacientes nuevos y actuales de Medicare · Inscripción anual de Medicare del 15 de octubre al 7 de diciembre
+Damos la bienvenida a pacientes nuevos y actuales de Medicare
 
 MEDICINA INTERNA CERTIFICADA POR LA JUNTA · ATENCIÓN CONFIABLE Y COMPASIVA PARA ADULTOS MAYORES CON MEDICARE
 
