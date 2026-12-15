@@ -65,7 +65,7 @@
       ]
     },
     {
-      "identifier": "urn:air:drk.care:es:webmcp:check-insurance-acceptance",
+      "identifier": "urn:air:drk.care:webmcp-es:check-insurance-acceptance",
       "displayName": "Verificación de seguros aceptados en VNHL",
       "type": "text/html",
       "url": "https://drk.care/es/",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "identifier": "urn:air:drk.care:es:webmcp:hours-and-location",
+      "identifier": "urn:air:drk.care:webmcp-es:hours-and-location",
       "displayName": "Horario y ubicación de VNHL",
       "type": "text/html",
       "url": "https://drk.care/es/",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "identifier": "urn:air:drk.care:es:webmcp:how-to-schedule",
+      "identifier": "urn:air:drk.care:webmcp-es:how-to-schedule",
       "displayName": "Cómo programar una cita en VNHL",
       "type": "text/html",
       "url": "https://drk.care/es/",
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "identifier": "urn:air:drk.care:es:webmcp:services",
+      "identifier": "urn:air:drk.care:webmcp-es:services",
       "displayName": "Servicios de VNHL",
       "type": "text/html",
       "url": "https://drk.care/es/",
