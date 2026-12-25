@@ -1,19 +1,25 @@
 # VN Healthy Living Medical Group
 
-> Last reviewed 2026-11-22. VN Healthy Living Medical Group (VNHL) is an independent solo-practice internal medicine and primary care clinic in Imperial Beach, California, led by Dr. Vijay Kuppurajan, MD ("Dr. K"), a board-certified physician affiliated with Sharp Health Plan and Sharp Community Medical Group (SCMG). We welcome new and current Medicare patients, care for adults age 18 and older, and offer Medicare senior wellness and medical weight management.
+> Last reviewed 2026-12-24. VN Healthy Living Medical Group (VNHL) is an independent solo-practice internal medicine and primary care clinic in Imperial Beach, California, led by Dr. Vijay Kuppurajan, MD ("Dr. K"), a board-certified internal medicine physician and primary care physician (PCP) affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG). Dr. K is honored to serve all adults age 18 and older as well as Medicare seniors. We welcome new and current Medicare patients and offer Medicare senior wellness and medical weight management.
+
+## Who Dr. K is
+Internist and internal medicine specialist mean the same thing. Dr. K is an internist: a primary care physician (PCP) trained to care for adults age 18 and older.
+
+Internista y especialista en medicina interna significan lo mismo. El Dr. K es internista: un médico de atención primaria (PCP) formado para atender a adultos de 18 años en adelante.
 
 ## Services
 - Medicare Senior Wellness (Medicare & You): Medicare Annual Wellness Visits (typically $0 co-pay for eligible Medicare patients), preventive screenings, medication review, and chronic condition management.
-- Primary care for adults 18+: annual physicals, diabetes, hypertension and high cholesterol management, acute illness visits, on-site blood work, and anxiety and depression screening.
+- Internal medicine primary care (PCP) for all adults 18+: annual physicals, diabetes, hypertension and high cholesterol management, acute illness visits, on-site blood work, and anxiety and depression screening.
 - Medical Weight Management: physician-supervised programs, including GLP-1 therapy when appropriate. Medicare members, including Medicare Advantage members, may be eligible for the Medicare GLP-1 Bridge Program; the office reviews eligibility individually. Educational content explains how excess weight drives heart, kidney, and metabolic risk (American Heart Association CKM advisory, 2023).
 - Bilingual care in English and Spanish (Hablamos Español).
-- Specialist referrals are coordinated through the Sharp and SCMG network. No referral is needed to see Dr. K.
+- Specialist referrals are coordinated through Sharp HealthCare and SCMG, depending on your insurance plan. No referral is needed to see Dr. K.
 
 ## Insurance
-- Private insurance: most plans, including Aetna, Humana, United Healthcare, Cigna, and many more.
+- Commercial insurance: most plans, including Aetna, UnitedHealthcare, and many more. With commercial insurance or Original Medicare, a Sharp plan is NOT required to choose Dr. K as your PCP.
+- Adults 18+ who are not on Medicare are welcome. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 - Medicare: Original Medicare, with or without a supplement or other private coverage; we accept various supplement and other private plans.
-- Medicare Advantage: Sharp-SCMG's Medicare Advantage plan only.
-- Call VNHL at (619) 429-7700 to clarify your specific plan.
+- Medicare Advantage (the one exception): only plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Original Medicare is accepted and needs no Sharp plan.
+- Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 
 ## Visit and Contact
 - Address: 707 Palm Ave, Imperial Beach, CA 91932 (next to the Hampton Inn & Suites, corner of Palm Ave and 7th)
@@ -21,10 +27,10 @@
 - Hours: Monday to Thursday 8:00 AM to 5:00 PM; Friday 8:00 AM to 12:00 PM
 - Public transit: MTS Bus Routes 933 and 934
 - New and current Medicare patients welcome; new patients accepted (adults 18+). Appointments are scheduled by phone; same-day sick visits are often available when you call early.
-- Areas served: Imperial Beach, Chula Vista, National City, San Ysidro, Coronado, and South Bay San Diego
+- Areas served: Imperial Beach, Nestor, Chula Vista, National City, San Ysidro, Coronado, and South Bay San Diego
 
 ## Pages (Markdown versions for AI assistants; the normal web page address is in parentheses)
-- [Home](https://drk.care/index.md): Medicare primary care overview, hours, and location (https://drk.care/)
+- [Home](https://drk.care/index.md): Internal medicine and Medicare primary care overview, hours, and location (https://drk.care/)
 - [About Dr. K](https://drk.care/about.md): background, specialties, and care philosophy (https://drk.care/about)
 - [Medicare & You: Senior Wellness](https://drk.care/senior-care.md): Medicare Annual Wellness Visits and preventive care (https://drk.care/senior-care)
 - [Medical Weight Management](https://drk.care/medical-weight-mgt.md): physician-supervised weight management (https://drk.care/medical-weight-mgt)
@@ -43,7 +49,7 @@
 
 ## Español (Spanish version)
 - La versión en español del sitio está en https://drk.care/es/ (Spanish pages live under /es/; each page is also available in English at the same name without /es/).
-- VN Healthy Living Medical Group es un consultorio independiente de medicina interna y atención primaria en Imperial Beach, California, a cargo del Dr. Vijay Kuppurajan, MD ("Dr. K"). Damos la bienvenida a pacientes nuevos y actuales de Medicare y atendemos a adultos de 18 años en adelante. Hablamos español. Teléfono: (619) 429-7700. Dirección: 707 Palm Ave, Imperial Beach, CA 91932. Horario: de lunes a jueves de 8:00 a. m. a 5:00 p. m.; viernes de 8:00 a. m. a 12:00 p. m.
+- VN Healthy Living Medical Group es un consultorio independiente de medicina interna y atención primaria (PCP) para todos los adultos de 18 años en adelante en Imperial Beach, California, a cargo del Dr. Vijay Kuppurajan, MD ("Dr. K"). Damos la bienvenida a pacientes nuevos y actuales de Medicare y atendemos a adultos de 18 años en adelante. Hablamos español. Teléfono: (619) 429-7700. Dirección: 707 Palm Ave, Imperial Beach, CA 91932. Horario: de lunes a jueves de 8:00 a. m. a 5:00 p. m.; viernes de 8:00 a. m. a 12:00 p. m.
 - [Inicio](https://drk.care/es/index.md): resumen de atención primaria de Medicare, horario y ubicación (https://drk.care/es/)
 - [Acerca del Dr. K](https://drk.care/es/about.md): trayectoria, especialidades y filosofía de atención (https://drk.care/es/about)
 - [Medicare y Usted: bienestar para adultos mayores](https://drk.care/es/senior-care.md): Visitas Anuales de Bienestar de Medicare y atención preventiva (https://drk.care/es/senior-care)

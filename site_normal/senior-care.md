@@ -1,9 +1,11 @@
 # Medicare Senior Wellness
 
+Serving adults in Imperial Beach, Chula Vista, Coronado and the South Bay.
+
 > Medicare senior wellness in Imperial Beach: Annual Wellness Visits, preventive care, and chronic condition management with Dr. Vijay Kuppurajan, MD. New & current Medicare patients welcome. (619) 429-7700.
 
 - Web page: https://drk.care/senior-care
-- Last reviewed: 2026-11-22
+- Last reviewed: 2026-12-24
 - Phone: (619) 429-7700 | Address: 707 Palm Ave, Imperial Beach, CA 91932
 
 ##### Sharp Top PCP Award
@@ -53,7 +55,7 @@ Ask Dr. K which checks are right for you
 - Blood sugar and cholesterol
 - Kidney health (a blood test and a urine test)
 - Your overall heart risk and a realistic weight goal
-Coverage for individual tests can differ from the visit itself. Call VNHL at (619) 429-7700 to clarify your specific plan.
+Coverage for individual tests can differ from the visit itself. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 
 [Schedule Your Annual Wellness Visit](tel:+16194297700) [How Weight Affects Heart, Kidney & Blood Sugar](medical-weight-mgt.md#heart-kidney-metabolic)
 
@@ -69,7 +71,7 @@ Core clinical offerings
 
 Annual Wellness Visit
 
-Comprehensive yearly evaluation, typically $0 co-pay for eligible Medicare patients. Call VNHL at (619) 429-7700 to clarify your specific plan.
+Comprehensive yearly evaluation, typically $0 co-pay for eligible Medicare patients. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 
 Core Service · Proactive Health
 
@@ -211,7 +213,7 @@ Find Us
 
 ### Welcome to Our Practice
 
-Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most private insurance, Original Medicare (with or without a supplement or other private coverage), and Sharp-SCMG's Medicare Advantage plan. Call VNHL at (619) 429-7700 to clarify your specific plan.
+Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 
 #### Address & Parking
 

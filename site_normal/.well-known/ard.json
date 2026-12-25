@@ -45,7 +45,8 @@
         "How do I make an appointment with Dr. K?",
         "Is Dr. Kuppurajan accepting new patients?",
         "Can I book a primary care appointment online in Imperial Beach?",
-        "How soon can a new patient be seen at VN Healthy Living?"
+        "How soon can a new patient be seen at VN Healthy Living?",
+        "Is there an internal medicine doctor near Chula Vista or Coronado accepting new adult patients?"
       ]
     },
     {
@@ -53,7 +54,7 @@
       "displayName": "VNHL services",
       "type": "text/html",
       "url": "https://drk.care/",
-      "description": "Describes the services Dr. K offers: Medicare senior wellness including Medicare Annual Wellness Visits, primary care for adults, medical weight management, and bilingual English and Spanish care. Read-only WebMCP tool \"get_services\" registered by the page; it never books appointments or collects patient data.",
+      "description": "Describes the services Dr. K offers: Medicare senior wellness including Medicare Annual Wellness Visits, internal medicine primary care (PCP) for adults 18 and older, medical weight management, and bilingual English and Spanish care. Read-only WebMCP tool \"get_services\" registered by the page; it never books appointments or collects patient data.",
       "capabilities": [
         "get_services"
       ],
@@ -109,7 +110,8 @@
         "¿Cómo hago una cita con el Dr. K?",
         "¿El Dr. Kuppurajan está aceptando pacientes nuevos?",
         "¿Puedo programar en línea una cita de atención primaria en Imperial Beach?",
-        "¿Qué tan pronto atienden a un paciente nuevo en VN Healthy Living?"
+        "¿Qué tan pronto atienden a un paciente nuevo en VN Healthy Living?",
+        "Is there an internal medicine doctor near Chula Vista or Coronado accepting new adult patients?"
       ]
     },
     {

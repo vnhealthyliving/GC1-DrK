@@ -1,14 +1,18 @@
 # About Dr. Vijay Kuppurajan, MD
 
-> Meet Dr. Vijay Kuppurajan, MD: board-certified internal medicine, Sharp-SCMG affiliated, serving Imperial Beach and South Bay San Diego. Original Medicare and Sharp-SCMG Medicare Advantage accepted. (619) 429-7700.
+Serving adults in Imperial Beach, Chula Vista, Coronado and the South Bay.
+
+> Meet Dr. K, board-certified internal medicine and primary care physician for adults 18+ and Medicare seniors in Imperial Beach. (619) 429-7700.
 
 - Web page: https://drk.care/about
 - Last reviewed: 2026-11-21
 - Phone: (619) 429-7700 | Address: 707 Palm Ave, Imperial Beach, CA 91932
 
-BOARD-CERTIFIED INTERNAL MEDICINE SPECIALIST DEDICATED TO PATIENT-CENTERED, EVIDENCE-BASED CARE.
+BOARD-CERTIFIED INTERNAL MEDICINE SPECIALIST, HONORED TO SERVE ADULTS 18+ AND MEDICARE SENIORS WITH PATIENT-CENTERED, EVIDENCE-BASED CARE.
 
 ### Meet Dr. K, Who Puts YOU FIRST in Imperial Beach
+
+Internist and internal medicine specialist mean the same thing. Dr. K is an internist: a primary care physician (PCP) trained to care for adults age 18 and older.
 
 [Call (619) 429-7700](tel:+16194297700)
 
@@ -154,7 +158,7 @@ Community & Insurance
 Communities Served & Insurance
 
 - **Communities Served:** Proudly serving Imperial Beach, Nestor, Coronado, and South San Diego communities.
-- **Insurance Accepted:** Most private insurance, Original Medicare (with or without a supplement or other private coverage), and Sharp-SCMG's Medicare Advantage plan. Call VNHL at (619) 429-7700 to clarify your specific plan.
+- **Insurance Accepted:** Most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 Local Access · Insurance Accepted
 
 Take the next step
@@ -169,7 +173,7 @@ Find Us
 
 ### Welcome to Our Practice
 
-Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most private insurance, Original Medicare (with or without a supplement or other private coverage), and Sharp-SCMG's Medicare Advantage plan. Call VNHL at (619) 429-7700 to clarify your specific plan.
+Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
 
 #### Address & Parking
 

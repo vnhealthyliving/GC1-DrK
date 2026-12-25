@@ -1,6 +1,6 @@
 {
   "_about": "Single source of truth for practice facts. Update here first, then regenerate the pages, llms.txt, Markdown pages, FAQ and WebMCP tools so they all agree.",
-  "last_reviewed": "2026-10-08",
+  "last_reviewed": "2026-12-24",
   "practice": {
     "name": "VN Healthy Living Medical Group",
     "physician": "Dr. Vijay Kuppurajan, MD (Dr. K)",
@@ -12,6 +12,7 @@
     "new_patients": "Adults 18 and older; schedule by phone only (no online booking, no request form)",
     "areas_served": [
       "Imperial Beach",
+      "Nestor",
       "Chula Vista",
       "National City",
       "San Ysidro",
@@ -21,9 +22,9 @@
     "languages": "English and Spanish (bilingual staff)"
   },
   "insurance": {
-    "closing_line": "Call VNHL at (619) 429-7700 to clarify your specific plan.",
-    "medicare_version": "For most private insurance, we accept Aetna, Humana, United Healthcare, Cigna, and many more. For Medicare, we accept Original Medicare with or without a supplement. For Medicare Advantage, we accept only Sharp-SCMG Advantage plans.",
-    "ads_safe_version": "For most private insurance, we accept Aetna, Humana, United Healthcare, Cigna, and many more. For seniors, we accept original senior medical insurance with or without a supplement. For senior HMO plans, we accept only Sharp-SCMG's senior HMO plan."
+    "closing_line": "Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+    "medicare_version": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. For Medicare, we accept Original Medicare with or without a supplement. For Medicare Advantage, we accept only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans.",
+    "ads_safe_version": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. For seniors, we accept original senior medical insurance with or without a supplement. For senior HMO plans, we accept only Sharp-SCMG's senior HMO plan."
   },
   "bridge_program_standard_answer": "Qualification and authorization depend on several factors. Call VNHL at (619) 429-7700 to schedule a visit. Dr. K will evaluate your specific medical conditions and coordinate the whole process with you to build a Healthy Living Plan Together.",
   "recognition": {
@@ -60,5 +61,5 @@
     "Compassionate Care Award year (plaque says 2022-2023)",
     "ADA parking wording (Dr. K review pending)"
   ],
-  "faq_questions": 32
+  "faq_questions": 40
 }

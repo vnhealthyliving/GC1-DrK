@@ -1,5 +1,7 @@
 # Medicare y bienestar para adultos mayores | Imperial Beach, CA
 
+Atendemos a adultos de Imperial Beach, Chula Vista, Coronado y el área de South Bay.
+
 > Bienestar para adultos mayores con Medicare en Imperial Beach: Visitas Anuales de Bienestar, atención preventiva y manejo de enfermedades crónicas con el Dr. Vijay Kuppurajan, MD. Damos la bienvenida a pacientes nuevos y actuales de Medicare. (619) 429-7700.
 
 - Página web: https://drk.care/es/senior-care
@@ -55,7 +57,7 @@ Pregunte al Dr. K qué revisiones son adecuadas para usted
 - El azúcar en la sangre y el colesterol
 - La salud de los riñones (un análisis de sangre y uno de orina)
 - Su riesgo general para el corazón y una meta de peso realista
-La cobertura de cada prueba puede ser distinta a la de la visita. Llame a VNHL al (619) 429-7700 para aclarar los detalles de su plan.
+La cobertura de cada prueba puede ser distinta a la de la visita. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
 
 [Programe su Visita Anual de Bienestar](tel:+16194297700) [Cómo afecta el peso al corazón, los riñones y el azúcar](medical-weight-mgt.html#heart-kidney-metabolic)
 
@@ -71,7 +73,7 @@ Servicios clínicos principales
 
 Visita Anual de Bienestar
 
-Evaluación anual completa, por lo general con copago de \$0 para pacientes elegibles de Medicare. Llame a VNHL al (619) 429-7700 para aclarar los detalles de su plan.
+Evaluación anual completa, por lo general con copago de \$0 para pacientes elegibles de Medicare. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
 
 Servicio principal · Salud proactiva
 
@@ -219,7 +221,7 @@ Encuéntrenos
 
 ## Bienvenidos a nuestro consultorio
 
-Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros privados, Medicare Original (con o sin plan suplementario u otra cobertura privada) y el plan Medicare Advantage de Sharp-SCMG. Llame a VNHL al (619) 429-7700 para aclarar los detalles de su plan.
+Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros comerciales (privados), Medicare Original (con o sin plan suplementario u otra cobertura privada) y los planes Medicare Advantage ofrecidos a través de SCMG (incluidos los planes elegibles de UnitedHealthcare). Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
 
 ### Dirección y estacionamiento
 

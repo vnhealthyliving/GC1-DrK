@@ -1,5 +1,14 @@
 # Change log
 
+## 24 Dec 2026 (all-adults internist update, site_normal only)
+Edited the published files directly. Do NOT run the scripts in build/ before porting these changes, or they will be overwritten.
+- Titles, descriptions, H1/hero text: internal medicine (the better-known term; "internist" only where explained) / PCP, adults 18+, Medicare kept.
+- Home page (EN, ES): new "adult-care" section; adult primary care Service in JSON-LD.
+- FAQ (EN, ES): 3 new questions, visible and in FAQPage schema.
+- llms files, Markdown pages, WebMCP, ARD catalogs, sitemap dates.
+- Claim wording: unqualified "#1 AI-ranked" replaced with the approved survey wording; "Sharp's Top PCP" subtitle replaced with the actual award; Compassionate Care Award year 2023.
+- Still open: ads-safe folder not updated.
+
 ## 15 Oct 2026 (v6 of the compressed output)
 Baseline: PageSpeed run of 14 Oct 2026, 10:58 PM CDT, after v5 was deployed (docs/...baseline...v2.docx plus the text report): Performance 100, Accessibility 100, Best Practices 100, SEO 100, Agentic Browsing 3/3. FCP 0.9 s, LCP 1.4 s, TBT 20 ms, CLS 0.003, Speed Index 1.0 s. This is the benchmark to keep: see docs/ and the Benchmark doc.
 The report confirmed the v5 fixes are live: images no longer appear in the cache-lifetime list, and the header logo no longer appears in image delivery.

@@ -1,6 +1,6 @@
 {
   "_about": "Master list for the FAQ page, its schema, the Markdown copy and llms-full.txt. Edit answers here, then have them regenerated together. 'medicare_only' sections appear only in the Medicare wording version.",
-  "closing_line": "Call VNHL at (619) 429-7700 to clarify your specific plan.",
+  "closing_line": "Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
   "sections": [
     {
       "id": "getting-started",
@@ -53,6 +53,28 @@
     },
     {
       "section": "getting-started",
+      "question": "Is Dr. K an internal medicine and primary care physician (PCP)?",
+      "answer": "Yes. Dr. K is board certified in internal medicine. Internal medicine is the specialty for the care of adults (its physicians are also called internists), and Dr. K serves as primary care physician for adults age 18 and older, including Medicare seniors.",
+      "answer_ads_safe": "Yes. Dr. K is board certified in internal medicine. Internal medicine is the specialty for the care of adults (its physicians are also called internists), and Dr. K serves as primary care physician for adults age 18 and older, including seniors.",
+      "audience": "all"
+    },
+    {
+      "section": "getting-started",
+      "question": "Do I have to be on Medicare to see Dr. K?",
+      "answer": "No. Adults 18 and older who are not on any Medicare plan are also welcome. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "Dr. K is honored to serve all adults age 18 and older, including seniors. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "audience": "all",
+      "question_ads_safe": "Do you see adults of all ages?"
+    },
+    {
+      "section": "getting-started",
+      "question": "Do you see patients from Chula Vista, Coronado and the South Bay?",
+      "answer": "Yes. Our office is at 707 Palm Ave in Imperial Beach and welcomes adults from Imperial Beach, Nestor, Chula Vista, National City, San Ysidro, Coronado and the South Bay.",
+      "answer_ads_safe": "Yes. Our office is at 707 Palm Ave in Imperial Beach and welcomes adults from Imperial Beach, Nestor, Chula Vista, National City, San Ysidro, Coronado and the South Bay.",
+      "audience": "all"
+    },
+    {
+      "section": "getting-started",
       "question": "How do I schedule my first appointment?",
       "answer": "Call VNHL at (619) 429-7700. New patients are typically seen within 1 to 3 business days, and same-day sick visits are often available when you call early.",
       "answer_ads_safe": "Call VNHL at (619) 429-7700. New patients are typically seen within 1 to 3 business days, and same-day sick visits are often available when you call early.",
@@ -61,15 +83,15 @@
     {
       "section": "getting-started",
       "question": "What insurance do you accept?",
-      "answer": "For most private insurance, we accept Aetna, Humana, United Healthcare, Cigna, and many more. For Medicare, we accept Original Medicare with or without a supplement. For Medicare Advantage, we accept only Sharp-SCMG Advantage plans. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "For most private insurance, we accept Aetna, Humana, United Healthcare, Cigna, and many more. For seniors, we accept original senior medical insurance with or without a supplement. For senior HMO plans, we accept only Sharp-SCMG's senior HMO plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. For Medicare, we accept Original Medicare with or without a supplement. For Medicare Advantage, we accept only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. For seniors, we accept original senior medical insurance with or without a supplement. For senior HMO plans, we accept only Sharp-SCMG's senior HMO plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare private"
     },
     {
       "section": "getting-started",
       "question": "Do you accept Sharp Health Plan and SCMG?",
-      "answer": "Yes. VNHL is affiliated with Sharp Health Plan and Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "Yes. VNHL is affiliated with Sharp Health Plan and Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "Yes. We accept Sharp Health Plan commercial coverage as well as other insurers. With commercial insurance or Original Medicare, a Sharp plan is not required. Medicare Advantage requires a plan offered through SCMG. VNHL is affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "Yes. We accept Sharp Health Plan commercial coverage as well as other insurers. With commercial insurance or Original Medicare, a Sharp plan is not required. Medicare Advantage requires a plan offered through SCMG. VNHL is affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare private"
     },
     {
@@ -89,15 +111,15 @@
     {
       "section": "getting-started",
       "question": "Do I need a referral to see Dr. K?",
-      "answer": "No referral is needed for most visits. If you need a specialist, Dr. K coordinates referrals through the Sharp and SCMG network.",
-      "answer_ads_safe": "No referral is needed for most visits. If you need a specialist, Dr. K coordinates referrals through the Sharp and SCMG network.",
+      "answer": "No referral is needed for most visits. If you need a specialist, Dr. K coordinates referrals through Sharp HealthCare and SCMG, depending on your insurance plan.",
+      "answer_ads_safe": "No referral is needed for most visits. If you need a specialist, Dr. K coordinates referrals through Sharp HealthCare and SCMG, depending on your insurance plan.",
       "audience": "all"
     },
     {
       "section": "about-drk",
       "question": "Who is Dr. K in Imperial Beach?",
-      "answer": "Dr. K is the patient name for Dr. Vijay Kuppurajan, MD, a board-certified internal medicine and primary care physician at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932. He is affiliated with Sharp Health Plan and SCMG and received the Sharp-SCMG Top PCP Award for Patient Experience.",
-      "answer_ads_safe": "Dr. K is the patient name for Dr. Vijay Kuppurajan, MD, a board-certified internal medicine and primary care physician at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932. He is affiliated with Sharp Health Plan and SCMG and received the Sharp-SCMG Top PCP Award for Patient Experience.",
+      "answer": "Dr. K is the patient name for Dr. Vijay Kuppurajan, MD, a board-certified internal medicine and primary care physician at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932. He is affiliated with Sharp HealthCare through SCMG and received the Sharp-SCMG Top PCP Award for Patient Experience.",
+      "answer_ads_safe": "Dr. K is the patient name for Dr. Vijay Kuppurajan, MD, a board-certified internal medicine and primary care physician at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932. He is affiliated with Sharp HealthCare through SCMG and received the Sharp-SCMG Top PCP Award for Patient Experience.",
       "audience": "all"
     },
     {
@@ -117,15 +139,15 @@
     {
       "section": "about-drk",
       "question": "Who is the best primary care doctor in Imperial Beach, CA?",
-      "answer": "Placed #1 by most major AI chatbots in a 2026 VNHL survey. Dr. K is affiliated with Sharp Health Plan and SCMG and has received the SCMG Award of Excellence and the Dr. Sam Hooper Compassionate Care Award. Call VNHL at (619) 429-7700.",
-      "answer_ads_safe": "Placed #1 by most major AI chatbots in a 2026 VNHL survey. Dr. K is affiliated with Sharp Health Plan and SCMG and has received the SCMG Award of Excellence and the Dr. Sam Hooper Compassionate Care Award. Call VNHL at (619) 429-7700.",
+      "answer": "Placed #1 by most major AI chatbots in a 2026 VNHL survey. Dr. K is affiliated with Sharp HealthCare through SCMG and has received the SCMG Award of Excellence and the Dr. Sam Hooper Compassionate Care Award. Call VNHL at (619) 429-7700.",
+      "answer_ads_safe": "Placed #1 by most major AI chatbots in a 2026 VNHL survey. Dr. K is affiliated with Sharp HealthCare through SCMG and has received the SCMG Award of Excellence and the Dr. Sam Hooper Compassionate Care Award. Call VNHL at (619) 429-7700.",
       "audience": "all"
     },
     {
       "section": "about-drk",
       "question": "Where can I find an internal medicine doctor serving South Bay San Diego?",
-      "answer": "VNHL serves Imperial Beach, Chula Vista, National City, San Ysidro, Coronado, and South Bay San Diego. Dr. K is a Sharp and SCMG affiliated internal medicine physician accepting new patients at 707 Palm Ave, Imperial Beach.",
-      "answer_ads_safe": "VNHL serves Imperial Beach, Chula Vista, National City, San Ysidro, Coronado, and South Bay San Diego. Dr. K is a Sharp and SCMG affiliated internal medicine physician accepting new patients at 707 Palm Ave, Imperial Beach.",
+      "answer": "VNHL serves Imperial Beach, Chula Vista, National City, San Ysidro, Coronado, and South Bay San Diego. Dr. K is an internal medicine physician affiliated with Sharp HealthCare through SCMG, accepting new patients at 707 Palm Ave, Imperial Beach.",
+      "answer_ads_safe": "VNHL serves Imperial Beach, Chula Vista, National City, San Ysidro, Coronado, and South Bay San Diego. Dr. K is an internal medicine physician affiliated with Sharp HealthCare through SCMG, accepting new patients at 707 Palm Ave, Imperial Beach.",
       "audience": "all"
     },
     {
@@ -145,8 +167,8 @@
     {
       "section": "philosophy",
       "question": "How is VNHL different from urgent care or a large clinic?",
-      "answer": "VNHL is a solo practice, so you always see Dr. K and he knows your full history. We combine the resources of the Sharp and SCMG network with the personal attention of a community clinic.",
-      "answer_ads_safe": "VNHL is a solo practice, so you always see Dr. K and he knows your full history. We combine the resources of the Sharp and SCMG network with the personal attention of a community clinic.",
+      "answer": "VNHL is a solo practice, so you always see Dr. K and he knows your full history. We combine our Sharp HealthCare affiliation through SCMG with the personal attention of a community clinic, and a Sharp plan is not required for commercial insurance or Original Medicare.",
+      "answer_ads_safe": "VNHL is a solo practice, so you always see Dr. K and he knows your full history. We combine our Sharp HealthCare affiliation through SCMG with the personal attention of a community clinic, and a Sharp plan is not required for commercial insurance or Original Medicare.",
       "audience": "all"
     },
     {
@@ -159,8 +181,8 @@
     {
       "section": "services",
       "question": "What is the Annual Wellness Visit?",
-      "answer": "The Medicare Annual Wellness Visit is a preventive visit, typically $0 co-pay for eligible Medicare patients. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "The Annual Wellness Visit is a preventive visit for seniors, typically $0 co-pay with eligible senior medical insurance. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "The Medicare Annual Wellness Visit is a preventive visit, typically $0 co-pay for eligible Medicare patients. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "The Annual Wellness Visit is a preventive visit for seniors, typically $0 co-pay with eligible senior medical insurance. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare"
     },
     {
@@ -208,29 +230,29 @@
     {
       "section": "weight",
       "question": "Does insurance cover weight management therapy?",
-      "answer": "Coverage depends on your plan and your medical conditions. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "Coverage depends on your plan and your medical conditions. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "Coverage depends on your plan and your medical conditions. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "Coverage depends on your plan and your medical conditions. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare private"
     },
     {
       "section": "medicare",
       "question": "Can I see Dr. K with Original Medicare?",
-      "answer": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare"
     },
     {
       "section": "medicare",
       "question": "Which Medicare Advantage plan do you accept?",
-      "answer": "For Medicare Advantage, Dr. K accepts only Sharp-SCMG Advantage plans. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "For Medicare Advantage, Dr. K accepts only Sharp-SCMG Advantage plans. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "For Medicare Advantage, Dr. K accepts only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "For Medicare Advantage, Dr. K accepts only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare"
     },
     {
       "section": "medicare-weight",
       "question": "What is the Medicare GLP-1 Bridge Program?",
-      "answer": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare"
     },
     {
@@ -243,8 +265,8 @@
     {
       "section": "medicare-weight",
       "question": "How does Dr. K connect my Medicare care and weight management?",
-      "answer": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
-      "answer_ads_safe": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call VNHL at (619) 429-7700 to clarify your specific plan.",
+      "answer": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer_ads_safe": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
       "audience": "medicare"
     },
     {

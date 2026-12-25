@@ -1,5 +1,7 @@
 # Control médico del peso · VN Healthy Living Medical Group | Imperial Beach, CA
 
+Atendemos a adultos de Imperial Beach, Chula Vista, Coronado y el área de South Bay.
+
 > Control médico del peso supervisado por un médico en Imperial Beach, incluida la terapia con GLP-1. El Dr. K revisa la elegibilidad para el Programa Puente de GLP-1 de Medicare. (619) 429-7700.
 
 - Página web: https://drk.care/es/medical-weight-mgt
@@ -19,7 +21,7 @@ Programa de control del peso supervisado por un médico · Imperial Beach, CA
 
 ★ Calificación de 4.9 de 5.0
 
-# Control médico avanzado del peso para adultos mayores
+# Control médico avanzado del peso para adultos y adultos mayores
 
 Dr. Vijay Kuppurajan, MD El mejor médico de atención primaria de Sharp · Internista certificado por la junta Donde la COMPASIÓN abarca  
 Cuidado integral, Competencia y Colaboración
@@ -53,7 +55,7 @@ Las buenas noticias
 - **Bajar de peso ayuda.** La AHA aconseja buscar una pérdida de peso de al menos el 5 % (unas 10 libras para una persona de 200 libras), con más beneficio si se pierde más. Bajar de peso y cambiar el estilo de vida puede mejorar la presión arterial, el azúcar en la sangre y la salud de los riñones en algunas personas. [1]
 - **No tiene que hacerlo solo.** El Dr. K ofrece control médico del peso supervisado por un médico, adaptado a su historial de salud, con apoyo para el estilo de vida y, cuando corresponde, opciones médicas.
 
-**Comience con una visita de bienestar.** Llame al (619) 429-7700 para programarla. Los pacientes de Medicare pueden preguntar por su Visita Anual de Bienestar (por lo general con copago de $0 para pacientes elegibles). Llame a VNHL para aclarar los detalles de su plan.
+**Comience con una visita de bienestar.** Llame al (619) 429-7700 para programarla. Los pacientes de Medicare pueden preguntar por su Visita Anual de Bienestar (por lo general con copago de $0 para pacientes elegibles). Llame a VNHL para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
 
 [Llame al (619) 429-7700](tel:+16194297700) [Medicare y Usted: Visita Anual de Bienestar](senior-care.html)
 
@@ -181,7 +183,7 @@ Encuéntrenos
 
 ## Bienvenidos a nuestro consultorio
 
-Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros privados, Medicare Original (con o sin plan suplementario u otra cobertura privada) y el plan Medicare Advantage de Sharp-SCMG. Llame a VNHL al (619) 429-7700 para aclarar los detalles de su plan.
+Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros comerciales (privados), Medicare Original (con o sin plan suplementario u otra cobertura privada) y los planes Medicare Advantage ofrecidos a través de SCMG (incluidos los planes elegibles de UnitedHealthcare). Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
 
 ### Dirección y estacionamiento
 
