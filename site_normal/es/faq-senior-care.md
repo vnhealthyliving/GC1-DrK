@@ -13,6 +13,10 @@ Medicare
 
 Seguro privado
 
+### Mi plan Medicare Advantage de Sharp Health Plan termina. ¿Puedo seguir viendo al Dr. K?
+
+Sí. Sharp Health Plan termina sus planes Medicare Advantage individuales, y usted puede seguir eligiendo al Dr. K como su médico de atención primaria (PCP). Medicare Advantage: planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Medicare Original: con o sin seguro suplementario. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
+
 ### Primeros pasos
 
 ¿El Dr. K está aceptando pacientes nuevos?
@@ -29,7 +33,7 @@ El Dr. K es su primer punto de contacto para cualquier problema de salud (en una
 
 ¿Necesito tener Medicare para consultar al Dr. K?
 
-No. Los adultos de 18 años en adelante que no tienen ningún plan de Medicare también son bienvenidos. Aceptamos la mayoría de los seguros comerciales, incluidos Aetna, UnitedHealthcare y muchos más. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+No. Los adultos de 18 años en adelante que no tienen ningún plan de Medicare también son bienvenidos. Seguro comercial (privado): la mayoría de los planes, incluidos Aetna y UnitedHealthcare. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Atienden a pacientes de Chula Vista, Coronado y South Bay?
 
@@ -41,11 +45,11 @@ Llame a VNHL al [(619) 429-7700](tel:+16194297700). Por lo general, los paciente
 
 ¿Qué seguros aceptan?
 
-Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Aceptamos la mayoría de los seguros comerciales, incluidos Aetna, UnitedHealthcare y muchos más. En el caso de Medicare, aceptamos Medicare Original, con o sin plan suplementario u otra cobertura privada. En el caso de Medicare Advantage, aceptamos únicamente los planes Medicare Advantage ofrecidos a través de Sharp Community Medical Group (SCMG), incluidos los planes elegibles de UnitedHealthcare. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Aceptamos lo siguiente. Seguro comercial (privado): la mayoría de los planes, incluidos Aetna y UnitedHealthcare. Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Aceptan Sharp Health Plan y SCMG?
 
-Sí. Aceptamos la cobertura comercial de Sharp Health Plan y también otras aseguradoras. Con un seguro comercial o Medicare Original, no se requiere un plan de Sharp. Medicare Advantage requiere un plan ofrecido a través de SCMG. VNHL está afiliado a Sharp HealthCare por medio de Sharp Community Medical Group (SCMG), y el Dr. K recibió el Premio al Mejor Médico de Atención Primaria de Sharp-SCMG por la Experiencia del Paciente. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Sí. Aceptamos la cobertura comercial de Sharp Health Plan y también otras aseguradoras. Con un seguro comercial o Medicare Original, no se requiere un plan de Sharp. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. VNHL está afiliado a Sharp HealthCare por medio de Sharp Community Medical Group (SCMG), y el Dr. K recibió el Premio al Mejor Médico de Atención Primaria de Sharp-SCMG por la Experiencia del Paciente. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Qué debo llevar a mi primera cita?
 
@@ -103,11 +107,11 @@ El Dr. K ofrece Visitas Anuales de Bienestar, exámenes físicos anuales, exáme
 
 ¿Qué es la Visita Anual de Bienestar?
 
-La Visita Anual de Bienestar de Medicare es una evaluación preventiva anual completa, por lo general con copago de \$0 para pacientes elegibles de Medicare. El Dr. K revisa sus riesgos de salud, sus medicamentos y sus exámenes, y elabora un plan de prevención personalizado. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+La Visita Anual de Bienestar de Medicare es una evaluación preventiva anual completa, por lo general con copago de \$0 para pacientes elegibles de Medicare. El Dr. K revisa sus riesgos de salud, sus medicamentos y sus exámenes, y elabora un plan de prevención personalizado. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Qué debo preguntar en mi Visita Anual de Bienestar?
 
-Pregunte al Dr. K qué revisiones son adecuadas para usted. Según su salud, pueden incluir su peso y la medida de su cintura, la presión arterial, el azúcar en la sangre y el colesterol, y pruebas de los riñones (un análisis de sangre y uno de orina). La cobertura de cada prueba puede ser distinta a la de la visita, así que llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Pregunte al Dr. K qué revisiones son adecuadas para usted. Según su salud, pueden incluir su peso y la medida de su cintura, la presión arterial, el azúcar en la sangre y el colesterol, y pruebas de los riñones (un análisis de sangre y uno de orina). La cobertura de cada prueba puede ser distinta a la de la visita, así que llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿VNHL ofrece atención bilingüe en español?
 
@@ -145,31 +149,31 @@ Llame a VNHL al [(619) 429-7700](tel:+16194297700) para programar una visita. El
 
 ¿El seguro cubre la terapia para el control del peso?
 
-La cobertura depende de su plan y de sus afecciones médicas. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+La cobertura depende de su plan y de sus afecciones médicas. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ### Medicare y seguros
 
 ¿Dan la bienvenida a pacientes nuevos y actuales de Medicare?
 
-Sí. VNHL da la bienvenida a pacientes nuevos y actuales de Medicare. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para programar una visita y confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Sí. VNHL da la bienvenida a pacientes nuevos y actuales de Medicare. Llámenos al [619-429-7700](tel:+16194297700) para programar una visita y confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 Estoy por cumplir 65 años o soy nuevo en Medicare. ¿Puedo ver al Dr. K?
 
-Sí, los pacientes nuevos de Medicare son bienvenidos. Si tiene Medicare Original, con o sin plan suplementario u otra cobertura privada, llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP). Si tiene Medicare Advantage, aceptamos únicamente los planes Medicare Advantage ofrecidos a través de Sharp Community Medical Group (SCMG), incluidos los planes elegibles de UnitedHealthcare.
+Sí, los pacientes nuevos de Medicare son bienvenidos. Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Puedo ver al Dr. K con Medicare Original?
 
-Sí. El Dr. K acepta Medicare Original, con o sin plan suplementario u otra cobertura privada. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Sí. El Dr. K acepta Medicare Original, con o sin plan suplementario. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Qué plan Medicare Advantage aceptan?
 
-En el caso de Medicare Advantage, el Dr. K acepta únicamente los planes Medicare Advantage ofrecidos a través de Sharp Community Medical Group (SCMG), incluidos los planes elegibles de UnitedHealthcare. Para Medicare Original, aceptamos diversos planes suplementarios y otros planes privados. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ### Medicare y control del peso
 
 ¿Qué es el Programa Puente de GLP-1 de Medicare?
 
-Es un programa temporal de los CMS que puede ayudar a los miembros elegibles de Medicare, incluidos los de Medicare Advantage, a obtener medicamentos con GLP-1 para el control del peso. La elegibilidad y los detalles son individuales, por lo que le pedimos que nos llame. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Es un programa temporal de los CMS que puede ayudar a los miembros elegibles de Medicare, incluidos los de Medicare Advantage, a obtener medicamentos con GLP-1 para el control del peso. La elegibilidad y los detalles son individuales, por lo que le pedimos que nos llame. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ¿Califico para el Programa Puente de GLP-1 de Medicare?
 
@@ -177,7 +181,7 @@ La calificación y la autorización dependen de varios factores. Llame a VNHL al
 
 ¿Cómo conecta el Dr. K mi atención de Medicare y el control del peso?
 
-Su Visita Anual de Bienestar de Medicare es un punto de partida natural. El Dr. K revisa su historial, sus medicamentos y sus metas, y luego coordina el control del peso con el resto de su atención en un solo Plan de Vida Saludable. Llame a VNHL al [(619) 429-7700](tel:+16194297700) para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Su Visita Anual de Bienestar de Medicare es un punto de partida natural. El Dr. K revisa su historial, sus medicamentos y sus metas, y luego coordina el control del peso con el resto de su atención en un solo Plan de Vida Saludable. Llámenos al [619-429-7700](tel:+16194297700) para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ### Ubicación y horario
 

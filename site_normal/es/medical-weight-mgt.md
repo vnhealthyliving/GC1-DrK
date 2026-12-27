@@ -55,7 +55,7 @@ Las buenas noticias
 - **Bajar de peso ayuda.** La AHA aconseja buscar una pérdida de peso de al menos el 5 % (unas 10 libras para una persona de 200 libras), con más beneficio si se pierde más. Bajar de peso y cambiar el estilo de vida puede mejorar la presión arterial, el azúcar en la sangre y la salud de los riñones en algunas personas. [1]
 - **No tiene que hacerlo solo.** El Dr. K ofrece control médico del peso supervisado por un médico, adaptado a su historial de salud, con apoyo para el estilo de vida y, cuando corresponde, opciones médicas.
 
-**Comience con una visita de bienestar.** Llame al (619) 429-7700 para programarla. Los pacientes de Medicare pueden preguntar por su Visita Anual de Bienestar (por lo general con copago de $0 para pacientes elegibles). Llame a VNHL para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+**Comience con una visita de bienestar.** Llame al (619) 429-7700 para programarla. Los pacientes de Medicare pueden preguntar por su Visita Anual de Bienestar (por lo general con copago de $0 para pacientes elegibles). Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 [Llame al (619) 429-7700](tel:+16194297700) [Medicare y Usted: Visita Anual de Bienestar](senior-care.html)
 
@@ -183,7 +183,7 @@ Encuéntrenos
 
 ## Bienvenidos a nuestro consultorio
 
-Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros comerciales (privados), Medicare Original (con o sin plan suplementario u otra cobertura privada) y los planes Medicare Advantage ofrecidos a través de SCMG (incluidos los planes elegibles de UnitedHealthcare). Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos lo siguiente. Seguro comercial (privado): la mayoría de los planes, incluidos Aetna y UnitedHealthcare. Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ### Dirección y estacionamiento
 

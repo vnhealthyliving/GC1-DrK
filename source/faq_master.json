@@ -1,6 +1,6 @@
 {
   "_about": "Master list for the FAQ page, its schema, the Markdown copy and llms-full.txt. Edit answers here, then have them regenerated together. 'medicare_only' sections appear only in the Medicare wording version.",
-  "closing_line": "Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+  "closing_line": "Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
   "sections": [
     {
       "id": "getting-started",
@@ -44,6 +44,7 @@
     }
   ],
   "questions": [
+    {"section": "getting-started", "question": "My Sharp Health Plan Medicare Advantage plan is ending. Can I still see Dr. K?", "answer": "Yes. Sharp Health Plan is ending its individual Medicare Advantage plans, and you can still choose Dr. K as your primary care physician (PCP). Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. Original Medicare: with or without a Supplement. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.", "answer_ads_safe": null, "audience": "medicare"},
     {
       "section": "getting-started",
       "question": "Is Dr. K accepting new patients?",
@@ -61,8 +62,8 @@
     {
       "section": "getting-started",
       "question": "Do I have to be on Medicare to see Dr. K?",
-      "answer": "No. Adults 18 and older who are not on any Medicare plan are also welcome. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "Dr. K is honored to serve all adults age 18 and older, including seniors. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "No. Adults 18 and older who are not on any Medicare plan are also welcome. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "Dr. K is honored to serve all adults age 18 and older, including seniors. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "all",
       "question_ads_safe": "Do you see adults of all ages?"
     },
@@ -83,15 +84,15 @@
     {
       "section": "getting-started",
       "question": "What insurance do you accept?",
-      "answer": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. For Medicare, we accept Original Medicare with or without a supplement. For Medicare Advantage, we accept only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. For seniors, we accept original senior medical insurance with or without a supplement. For senior HMO plans, we accept only Sharp-SCMG's senior HMO plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept the following. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. For seniors, we accept original senior medical insurance with or without a supplement. For senior HMO plans, we accept only Sharp-SCMG's senior HMO plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare private"
     },
     {
       "section": "getting-started",
       "question": "Do you accept Sharp Health Plan and SCMG?",
-      "answer": "Yes. We accept Sharp Health Plan commercial coverage as well as other insurers. With commercial insurance or Original Medicare, a Sharp plan is not required. Medicare Advantage requires a plan offered through SCMG. VNHL is affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "Yes. We accept Sharp Health Plan commercial coverage as well as other insurers. With commercial insurance or Original Medicare, a Sharp plan is not required. Medicare Advantage requires a plan offered through SCMG. VNHL is affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "Yes. We accept Sharp Health Plan commercial coverage as well as other insurers. With commercial insurance or Original Medicare, a Sharp plan is not required. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. VNHL is affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "Yes. We accept Sharp Health Plan commercial coverage as well as other insurers. With commercial insurance or Original Medicare, a Sharp plan is not required. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. VNHL is affiliated with Sharp HealthCare through Sharp Community Medical Group (SCMG), and Dr. K received the Sharp-SCMG Top PCP Award for Patient Experience. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare private"
     },
     {
@@ -181,8 +182,8 @@
     {
       "section": "services",
       "question": "What is the Annual Wellness Visit?",
-      "answer": "The Medicare Annual Wellness Visit is a preventive visit, typically $0 co-pay for eligible Medicare patients. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "The Annual Wellness Visit is a preventive visit for seniors, typically $0 co-pay with eligible senior medical insurance. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "The Medicare Annual Wellness Visit is a preventive visit, typically $0 co-pay for eligible Medicare patients. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "The Annual Wellness Visit is a preventive visit for seniors, typically $0 co-pay with eligible senior medical insurance. Dr. K reviews your health risks, medications, and screenings and builds a personalized prevention plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare"
     },
     {
@@ -230,29 +231,29 @@
     {
       "section": "weight",
       "question": "Does insurance cover weight management therapy?",
-      "answer": "Coverage depends on your plan and your medical conditions. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "Coverage depends on your plan and your medical conditions. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "Coverage depends on your plan and your medical conditions. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "Coverage depends on your plan and your medical conditions. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare private"
     },
     {
       "section": "medicare",
       "question": "Can I see Dr. K with Original Medicare?",
-      "answer": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "Yes. Dr. K accepts Original Medicare with or without a supplement plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare"
     },
     {
       "section": "medicare",
       "question": "Which Medicare Advantage plan do you accept?",
-      "answer": "For Medicare Advantage, Dr. K accepts only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "For Medicare Advantage, Dr. K accepts only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare"
     },
     {
       "section": "medicare-weight",
       "question": "What is the Medicare GLP-1 Bridge Program?",
-      "answer": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "It is a temporary CMS program that may help eligible Medicare members, including Medicare Advantage members, access GLP-1 medications for weight management. Eligibility and details are individual, so please call us. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare"
     },
     {
@@ -265,8 +266,8 @@
     {
       "section": "medicare-weight",
       "question": "How does Dr. K connect my Medicare care and weight management?",
-      "answer": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
-      "answer_ads_safe": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.",
+      "answer": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
+      "answer_ads_safe": "Your Medicare Annual Wellness Visit is a natural starting point. Dr. K reviews your history, medications, and goals, then coordinates weight management with the rest of your care in one Healthy Living Plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.",
       "audience": "medicare"
     },
     {

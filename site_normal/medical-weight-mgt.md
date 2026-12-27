@@ -53,7 +53,7 @@ The encouraging news
 - **Weight loss helps.** The AHA advises aiming for at least a 5% weight loss (about 10 pounds for a 200-pound person), with more benefit from greater loss. Weight loss and lifestyle change may improve blood pressure, blood sugar, and kidney health in some people. [1]
 - **You do not have to do it alone.** Dr. K offers physician-supervised medical weight management built around your health history, with lifestyle support and, when appropriate, medical options.
 
-**Start with a Wellness Visit.** Call (619) 429-7700 to schedule. Medicare patients can ask about their Annual Wellness Visit (typically $0 co-pay for eligible patients). Call VNHL for confirmation about your insurance before you decide on any plan or PCP.
+**Start with a Wellness Visit.** Call (619) 429-7700 to schedule. Medicare patients can ask about their Annual Wellness Visit (typically $0 co-pay for eligible patients). Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 [Call (619) 429-7700](tel:+16194297700) [Medicare & You: Annual Wellness Visit](senior-care.md)
 
@@ -175,7 +175,7 @@ Find Us
 
 ### Welcome to Our Practice
 
-Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Serving Imperial Beach, Coronado, and South San Diego communities. We accept the following. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 #### Address & Parking
 

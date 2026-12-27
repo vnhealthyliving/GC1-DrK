@@ -38,6 +38,10 @@ Elegido por colegas y pacientes
 
 Hogar médico centrado en el paciente
 
+## ¿Termina su plan Medicare Advantage de Sharp Health Plan?
+
+Sharp Health Plan termina sus planes Medicare Advantage individuales. Seguros comerciales (privados): Aetna, Blue Shield, United Healthcare y más. Medicare Original: con o sin seguro suplementario. Medicare Advantage: planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
+
 ## Su camino hacia el bienestar comienza aquí
 
 Como su hogar médico en Imperial Beach, VN Healthy Living une una atención confiable y compasiva con un liderazgo clínico experto. Juntos creamos un plan de vida saludable a su medida, centrado en actividades preventivas como las Visitas Anuales de Bienestar, el manejo de enfermedades crónicas y la vitalidad a largo plazo.
@@ -57,7 +61,7 @@ Pregunte al Dr. K qué revisiones son adecuadas para usted
 - El azúcar en la sangre y el colesterol
 - La salud de los riñones (un análisis de sangre y uno de orina)
 - Su riesgo general para el corazón y una meta de peso realista
-La cobertura de cada prueba puede ser distinta a la de la visita. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+La cobertura de cada prueba puede ser distinta a la de la visita. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 [Programe su Visita Anual de Bienestar](tel:+16194297700) [Cómo afecta el peso al corazón, los riñones y el azúcar](medical-weight-mgt.html#heart-kidney-metabolic)
 
@@ -73,7 +77,7 @@ Servicios clínicos principales
 
 Visita Anual de Bienestar
 
-Evaluación anual completa, por lo general con copago de \$0 para pacientes elegibles de Medicare. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Evaluación anual completa, por lo general con copago de \$0 para pacientes elegibles de Medicare. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 Servicio principal · Salud proactiva
 
@@ -221,7 +225,7 @@ Encuéntrenos
 
 ## Bienvenidos a nuestro consultorio
 
-Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros comerciales (privados), Medicare Original (con o sin plan suplementario u otra cobertura privada) y los planes Medicare Advantage ofrecidos a través de SCMG (incluidos los planes elegibles de UnitedHealthcare). Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos lo siguiente. Seguro comercial (privado): la mayoría de los planes, incluidos Aetna y UnitedHealthcare. Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ### Dirección y estacionamiento
 

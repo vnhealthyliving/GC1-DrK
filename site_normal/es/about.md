@@ -159,7 +159,7 @@ Comunidad y seguros
 Comunidades que atendemos y seguros
 
 - **Comunidades que atendemos:** Con orgullo atendemos a las comunidades de Imperial Beach, Nestor, Coronado y el sur de San Diego.
-- **Seguros que aceptamos:** La mayoría de los seguros comerciales (privados), Medicare Original (con o sin plan suplementario u otra cobertura privada) y los planes Medicare Advantage ofrecidos a través de SCMG (incluidos los planes elegibles de UnitedHealthcare). Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+- **Seguros que aceptamos:** Seguro comercial (privado): la mayoría de los planes, incluidos Aetna y UnitedHealthcare. Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 Acceso local · Seguros aceptados
 
@@ -175,7 +175,7 @@ Encuéntrenos
 
 ## Bienvenidos a nuestro consultorio
 
-Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos con gusto la mayoría de los seguros comerciales (privados), Medicare Original (con o sin plan suplementario u otra cobertura privada) y los planes Medicare Advantage ofrecidos a través de SCMG (incluidos los planes elegibles de UnitedHealthcare). Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llame a VNHL al (619) 429-7700 para confirmar su seguro antes de decidirse por cualquier plan o médico de atención primaria (PCP).
+Atendemos a las comunidades de Imperial Beach, Coronado y el sur de San Diego. Aceptamos lo siguiente. Seguro comercial (privado): la mayoría de los planes, incluidos Aetna y UnitedHealthcare. Medicare Original: con o sin plan suplementario. Medicare Advantage: los planes afiliados a Sharp-SCMG, incluidos los planes HMO de UnitedHealthcare. Le invitamos a elegir al Dr. K como su médico de atención primaria (PCP). Con un seguro comercial o Medicare Original, no necesita un plan de Sharp. Llámenos al 619-429-7700 para confirmar su seguro antes de elegir un plan o un médico de atención primaria.
 
 ### Dirección y estacionamiento
 

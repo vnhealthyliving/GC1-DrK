@@ -158,7 +158,7 @@ Community & Insurance
 Communities Served & Insurance
 
 - **Communities Served:** Proudly serving Imperial Beach, Nestor, Coronado, and South San Diego communities.
-- **Insurance Accepted:** Most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+- **Insurance Accepted:** Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 Local Access · Insurance Accepted
 
 Take the next step
@@ -173,7 +173,7 @@ Find Us
 
 ### Welcome to Our Practice
 
-Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Serving Imperial Beach, Coronado, and South San Diego communities. We accept the following. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 #### Address & Parking
 

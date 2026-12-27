@@ -22,6 +22,10 @@ Physician-Supervised Weight & Metabolic Management
 
 4.9 out of 5.0 Rating
 
+## Is your Sharp Health Plan Medicare Advantage plan ending?
+
+Sharp Health Plan is ending its individual Medicare Advantage plans. Commercial (private) insurance: Aetna, Blue Shield, United Healthcare, and more. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
+
 ## Medicare Senior Wellness & Preventive Care at VN Healthy Living
 
 Dr. Vijay Kuppurajan, MD Sharp's Top PCP · Board-Certified Internist Where COMPASSION Encapsulates Comprehensiveness, Competence, and Collaboration
@@ -55,7 +59,7 @@ Ask Dr. K which checks are right for you
 - Blood sugar and cholesterol
 - Kidney health (a blood test and a urine test)
 - Your overall heart risk and a realistic weight goal
-Coverage for individual tests can differ from the visit itself. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Coverage for individual tests can differ from the visit itself. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 [Schedule Your Annual Wellness Visit](tel:+16194297700) [How Weight Affects Heart, Kidney & Blood Sugar](medical-weight-mgt.md#heart-kidney-metabolic)
 
@@ -71,7 +75,7 @@ Core clinical offerings
 
 Annual Wellness Visit
 
-Comprehensive yearly evaluation, typically $0 co-pay for eligible Medicare patients. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Comprehensive yearly evaluation, typically $0 co-pay for eligible Medicare patients. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 Core Service · Proactive Health
 
@@ -213,7 +217,7 @@ Find Us
 
 ### Welcome to Our Practice
 
-Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Serving Imperial Beach, Coronado, and South San Diego communities. We accept the following. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 #### Address & Parking
 

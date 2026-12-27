@@ -8,11 +8,11 @@
   if (!mc || typeof mc.registerTool !== 'function') { return; }
 
   var PHONE = '(619) 429-7700';
-  var CLOSING = 'Call VNHL at ' + PHONE + ' for confirmation about your insurance before you decide on any plan or PCP.';
+  var CLOSING = 'Call us at ' + '619-429-7700' + ' to confirm your insurance before choosing a plan or a primary care doctor.';
   var INSURANCE = {
-    'private': 'We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more.',
-    'original_medicare': 'For Medicare, we accept Original Medicare with or without a supplement or other private coverage.',
-    'medicare_advantage': 'For Medicare Advantage, we accept only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans.'
+    'private': 'We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare.',
+    'original_medicare': 'For Medicare, we accept Original Medicare with or without a Supplement.',
+    'medicare_advantage': 'Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans.'
   };
   var SERVICES = {
     senior_wellness: 'Medicare Senior Wellness (Medicare & You), with new and current Medicare patients welcome: Medicare Annual Wellness Visits (typically $0 co-pay for eligible Medicare patients), preventive screenings, medication review, and chronic condition management.',

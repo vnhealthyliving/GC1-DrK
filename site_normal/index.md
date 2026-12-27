@@ -18,6 +18,10 @@ Internist and internal medicine specialist mean the same thing. Dr. K is an inte
 
 Medicare & You
 
+## Is your Sharp Health Plan Medicare Advantage plan ending?
+
+Sharp Health Plan is ending its individual Medicare Advantage plans. Commercial (private) insurance: Aetna, Blue Shield, United Healthcare, and more. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
+
 ### Medicare Senior Wellness in Imperial Beach
 
 Welcoming new and current Medicare patients. Dr. K provides primary care, preventive care and chronic condition management for Medicare seniors in Imperial Beach, Coronado, Chula Vista and the South Bay.
@@ -26,19 +30,19 @@ Medicare Annual Wellness Visit
 
 A yearly preventive visit, typically $0 co-pay for eligible Medicare patients. Dr. K reviews your history, medications and goals and builds your Healthy Living Plan with you.
 
-Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP
+Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor
 
 Original Medicare
 
-We accept Original Medicare, with or without a supplement or other private coverage.
+We accept Original Medicare, with or without a Supplement.
 
-Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP
+Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor
 
 Medicare Advantage through Sharp-SCMG
 
-For Medicare Advantage, we accept only Medicare Advantage plans offered through Sharp Community Medical Group (SCMG), including eligible UnitedHealthcare plans.
+Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans.
 
-Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP
+Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor
 
 Heart, Kidney & Metabolic Health
 
@@ -54,7 +58,7 @@ Internal Medicine · Adults 18+
 
 Dr. K is honored to serve all adults, age 18 and older, as well as Medicare seniors in our community, with the same trusted, compassionate care recognized by the SCMG Award of Excellence, Top Coronado PCP for Patient Experience Score, Q2 2026.
 
-Adults 18 and older who are not on any Medicare plan are also welcome. We accept most commercial insurance, including Aetna, UnitedHealthcare, and many more. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Adults 18 and older who are not on any Medicare plan are also welcome. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 Internist = Internal Medicine Specialist
 
@@ -156,7 +160,7 @@ Find Us
 
 ### Welcome to Our Practice
 
-Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most commercial (private) insurance, Original Medicare (with or without a supplement or other private coverage), and Medicare Advantage plans offered through SCMG (including eligible UnitedHealthcare plans). We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call VNHL at (619) 429-7700 for confirmation about your insurance before you decide on any plan or PCP.
+Serving Imperial Beach, Coronado, and South San Diego communities. We accept the following. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare. Original Medicare: with or without a Supplement. Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans. We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.
 
 #### Address & Parking
 
