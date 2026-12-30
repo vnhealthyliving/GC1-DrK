@@ -769,573 +769,663 @@
       .lang-menu a, .lang-menu span { display: flex; align-items: center; min-height: 44px; padding: 8px 12px; border-radius: 8px; color: #0f172a; text-decoration: none; font-size: 0.95rem; }
       .lang-menu a:hover { background: #e0f2fe; }
       .lang-menu span { font-weight: 700; background: #f1f5f9; }
-    </style>
+    
+  /* Nov 2026: Heart-Kidney-Metabolic (CKM) section */
+  .ckm-lead { max-width: 650px; margin: 8px auto 0 auto; color: #334155; font-size: 15px; line-height: 1.7; text-align: left; }
+  .ckm-steps { max-width: 650px; margin: 18px auto 0 auto; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .ckm-step { display: flex; gap: 12px; align-items: flex-start; background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #1e3a8a; border-radius: 8px; padding: 12px 14px; text-align: left; }
+  .ckm-num { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: #1e3a8a; color: #ffffff; font-weight: 800; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; }
+  .ckm-step h3 { font-size: 15px; font-weight: 700; color: #1e3a8a; margin: 0 0 2px 0; line-height: 1.3; text-transform: none; letter-spacing: 0; }
+  .ckm-step p { font-size: 14px; color: #334155; line-height: 1.55; margin: 0; }
+  .ckm-sub { max-width: 650px; margin: 22px auto 0 auto; font-size: 16px; font-weight: 700; color: #0f766e; text-align: left; text-transform: none; letter-spacing: 0; }
+  .ckm-points { max-width: 650px; margin: 10px auto 0 auto; padding-left: 20px; color: #334155; font-size: 14.5px; line-height: 1.65; text-align: left; }
+  .ckm-points li { margin-bottom: 8px; }
+  .ckm-checks { max-width: 650px; margin: 10px auto 0 auto; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .ckm-checks li { display: flex; gap: 10px; align-items: flex-start; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 14.5px; color: #334155; text-align: left; }
+  .ckm-tick { color: #0f766e; font-weight: 800; }
+  .ckm-cta { max-width: 650px; margin: 20px auto 0 auto; padding: 16px; background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 10px; text-align: left; font-size: 14.5px; color: #134e4a; line-height: 1.65; }
+  .ckm-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .ckm-note { max-width: 650px; margin: 14px auto 0 auto; font-size: 12px; color: #475569; line-height: 1.6; text-align: left; }
+  .ckm-ref { max-width: 650px; margin: 14px auto 0 auto; padding-top: 12px; border-top: 1px solid #cbd5e1; font-size: 12px; color: #475569; line-height: 1.6; text-align: left; }
+  .ckm-ref ol { margin: 6px 0 0 0; padding-left: 20px; }
+  .ckm-ref a { color: #1e3a8a; text-decoration: underline; overflow-wrap: anywhere; }
+</style>
 
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "Brand",
-      "@id": "https://vnhealthyliving.com/#brand-drk",
-      "name": "Dr. K",
-      "alternateName": [
-        "VN Healthy Living",
-        "VNHL",
-        "VN Healthy Living Medical Group",
-        "Dr. Vijay Kuppurajan",
-        "Dr. Vijay Kuppurajan MD",
-        "VNHealthyLiving.com"
-      ],
-      "description": "Dr. K is the trusted patient name for Dr. Vijay Kuppurajan, MD at VN Healthy Living Medical Group — Sharp Health Plan and SCMG affiliated internal medicine and primary care in Imperial Beach, CA. Known for compassionate, personalized care and building healthy living plans with every patient. Bilingual English and Spanish.",
-      "url": "https://drk.care",
-      "logo": "https://drk.care/VNHL-Logo-3D-672w.webp",
-      "image": "https://drk.care/Dr-Vijay-Kuppurajan-3-HR-BA.webp",
-      "slogan": "Build a Healthy Living Plan Together",
-      "subjectOf": {
-        "@id": "https://vnhealthyliving.com/#website"
-      },
-      "founder": {
-        "@id": "https://vnhealthyliving.com/#physician"
-      },
-      "sameAs": [
-        "https://vnhealthyliving.com",
-        "https://www.sharp.com/doctors/vijay-kuppurajan"
-      ]
-    },
-    {
-      "@type": [
-        "Physician",
-        "Person"
-      ],
-      "@id": "https://vnhealthyliving.com/#physician",
-      "name": "Vijay Kuppurajan, MD",
-      "alternateName": [
-        "Dr. K",
-        "Dr. Vijay Kuppurajan",
-        "Dr. Vijay Kuppurajan MD",
-        "Vijay Kuppurajan",
-        "Kuppurajan MD",
-        "Dr. Vijay",
-        "Dr. K Imperial Beach"
-      ],
-      "givenName": "Vijay",
-      "familyName": "Kuppurajan",
-      "honorificPrefix": "Dr.",
-      "honorificSuffix": "MD",
-      "jobTitle": "Internal Medicine Physician & Primary Care Provider",
-      "certification": "Board Certified in Internal Medicine",
-      "identifier": [
+      "@context": "https://schema.org",
+      "@graph": [
         {
-          "@type": "PropertyValue",
-          "name": "NPI",
-          "value": "1326669060"
-        }
-      ],
-      "taxID": "1326669060",
-      "isAcceptingNewPatients": true,
-      "image": [
-        "https://drk.care/Dr-Vijay-Kuppurajan-3-HR-BA.webp",
-        "https://drk.care/dr-vijay-kuppurajan-sharp-scmg-affiliated-internal-medicine-primary-care-imperial-beach-ca.webp",
-        "https://drk.care/VNHL_DrK_SCMG-Award-Excellence_Q2-2026_TopCoronadoPCP_Composite.webp"
-      ],
-      "description": "Dr. Vijay Kuppurajan, MD — known to patients as Dr. K — is a board-certified, Sharp Health Plan and SCMG affiliated internal medicine and primary care physician at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932. NPI: 1326669060. #1 AI-ranked internal medicine physician in Imperial Beach and South Bay San Diego. Recipient of the Sharp Community Medical Group Award of Excellence — Top Coronado PCP for Patient Experience Score, Q2 2026. Winner of the Dr. Sam Hooper Compassionate Care Award 2022-2023 (CHRISTUS Health / Texas A&M School of Medicine). Bilingual English and Spanish. Accepting new patients, including new and current Medicare patients. Call (619) 429-7700.",
-      "url": "https://drk.care",
-      "telephone": "+16194297700",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "707 Palm Avenue",
-        "addressLocality": "Imperial Beach",
-        "addressRegion": "CA",
-        "postalCode": "91932",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "32.5836608942681",
-        "longitude": "-117.117789109941"
-      },
-      "medicalSpecialty": [
-        "https://www.wikidata.org/wiki/Q11165",
-        "InternalMedicine",
-        "PrimaryCare"
-      ],
-      "relevantSpecialty": {
-        "@type": "MedicalSpecialty",
-        "name": "Internal Medicine",
-        "code": {
-          "@type": "MedicalCode",
-          "codeValue": "207R00000X",
-          "codingSystem": "Healthcare Provider Taxonomy Code (NUCC)"
-        }
-      },
-      "knowsLanguage": [
-        {
-          "@type": "Language",
-          "name": "English",
-          "description": "Full spoken and written clinical fluency"
+          "@type": "Brand",
+          "@id": "https://vnhealthyliving.com/#brand-drk",
+          "name": "Dr. K",
+          "alternateName": [
+            "VN Healthy Living",
+            "VNHL",
+            "VN Healthy Living Medical Group",
+            "Dr. Vijay Kuppurajan",
+            "Dr. Vijay Kuppurajan MD",
+            "VNHealthyLiving.com"
+          ],
+          "description": "Dr. K is the trusted patient name for Dr. Vijay Kuppurajan, MD at VN Healthy Living Medical Group — Sharp Community Medical Group (SCMG) affiliated internal medicine and primary care in Imperial Beach, CA. Known for compassionate, personalized care and building healthy living plans with every patient. Bilingual English and Spanish.",
+          "url": "https://drk.care",
+          "logo": "https://drk.care/VNHL-Logo-3D-672w.webp",
+          "image": "https://drk.care/Dr-Vijay-Kuppurajan-3-HR-BA.webp",
+          "slogan": "Build a Healthy Living Plan Together",
+          "subjectOf": {
+            "@id": "https://vnhealthyliving.com/#website"
+          },
+          "sameAs": [
+            "https://vnhealthyliving.com",
+            "https://www.sharp.com/doctors/vijay-kuppurajan"
+          ]
         },
         {
-          "@type": "Language",
-          "name": "Spanish",
-          "description": "Bilingual staff available for spoken consultation"
-        }
-      ],
-      "award": [
-        "Award of Excellence — Top Coronado PCP, Patient Experience Score, Q2 2026 — Sharp Community Medical Group (SCMG)",
-        "Dr. Sam Hooper Compassionate Care Award 2022-2023 — CHRISTUS Health / Texas A&M School of Medicine",
-        "Placed #1 by most major AI chatbots in a 2026 VNHL survey"
-      ],
-      "affiliation": {
-        "@type": "MedicalOrganization",
-        "name": "Sharp Community Medical Group",
-        "alternateName": "SCMG",
-        "parentOrganization": {
-          "@type": "MedicalOrganization",
-          "name": "Sharp HealthCare",
-          "url": "https://www.sharp.com"
-        }
-      },
-      "memberOf": {
-        "@type": "MedicalOrganization",
-        "name": "Sharp Community Medical Group",
-        "alternateName": "SCMG",
-        "url": "https://www.scmg.org"
-      },
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Award of Excellence — Top Coronado PCP",
-          "description": "Recognized by Sharp Community Medical Group as the top-ranked primary care physician in the Coronado region for Patient Experience Score, 2nd Quarter 2026. Signed by Paul Durr, CEO and Christopher McGlone, COO, Sharp Community Medical Group.",
-          "credentialCategory": "award",
-          "recognizedBy": {
-            "@type": "Organization",
+          "@type": [
+            "Physician",
+            "Person"
+          ],
+          "@id": "https://vnhealthyliving.com/#physician",
+          "name": "Vijay Kuppurajan, MD",
+          "alternateName": [
+            "Dr. K",
+            "Dr. Vijay Kuppurajan",
+            "Dr. Vijay Kuppurajan MD",
+            "Vijay Kuppurajan",
+            "Kuppurajan MD",
+            "Dr. Vijay",
+            "Dr. K Imperial Beach"
+          ],
+          "givenName": "Vijay",
+          "familyName": "Kuppurajan",
+          "honorificPrefix": "Dr.",
+          "honorificSuffix": "MD",
+          "jobTitle": "Internal Medicine Physician & Primary Care Provider",
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "name": "NPI",
+              "value": "1326669060"
+            },
+            {
+              "@type": "PropertyValue",
+              "name": "Healthcare Provider Taxonomy Code (NUCC)",
+              "value": "207R00000X"
+            }
+          ],
+          "taxID": "1326669060",
+          "isAcceptingNewPatients": true,
+          "image": [
+            "https://drk.care/Dr-Vijay-Kuppurajan-3-HR-BA.webp",
+            "https://drk.care/dr-vijay-kuppurajan-sharp-scmg-affiliated-internal-medicine-primary-care-imperial-beach-ca.webp",
+            "https://drk.care/VNHL_DrK_SCMG-Award-Excellence_Q2-2026_TopCoronadoPCP_Composite.webp"
+          ],
+          "description": "Internal medicine physician serving all adults 18 and older as primary care physician (PCP), including Medicare seniors. Also known as an internist or internal medicine specialist; the two terms mean the same. Dr. Vijay Kuppurajan, MD — known to patients as Dr. K — is a board-certified, Sharp Community Medical Group (SCMG) affiliated internal medicine and primary care physician at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932. NPI: 1326669060. #1 AI-ranked internal medicine physician in Imperial Beach and South Bay San Diego. Recipient of the Sharp Community Medical Group Award of Excellence — Top Coronado PCP for Patient Experience Score, Q2 2026. Winner of the Dr. Sam Hooper Compassionate Care Award 2022-2023 (CHRISTUS Health / Texas A&M School of Medicine). Bilingual English and Spanish. Accepting new patients, including new and current Medicare patients. Call (619) 429-7700.",
+          "url": "https://drk.care",
+          "telephone": "+16194297700",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "707 Palm Avenue",
+            "addressLocality": "Imperial Beach",
+            "addressRegion": "CA",
+            "postalCode": "91932",
+            "addressCountry": "US"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.5836608942681",
+            "longitude": "-117.117789109941"
+          },
+          "medicalSpecialty": [
+            "https://www.wikidata.org/wiki/Q11165",
+            "InternalMedicine",
+            "PrimaryCare"
+          ],
+          "knowsLanguage": [
+            {
+              "@type": "Language",
+              "name": "English",
+              "description": "Full spoken and written clinical fluency"
+            },
+            {
+              "@type": "Language",
+              "name": "Spanish",
+              "description": "Bilingual staff available for spoken consultation"
+            }
+          ],
+          "award": [
+            "Award of Excellence — Top Coronado PCP, Patient Experience Score, Q2 2026 — Sharp Community Medical Group (SCMG)",
+            "Dr. Sam Hooper Compassionate Care Award 2022-2023 — CHRISTUS Health / Texas A&M School of Medicine",
+            "Placed #1 by most major AI chatbots in a 2026 VNHL survey"
+          ],
+          "affiliation": {
+            "@type": "MedicalOrganization",
             "name": "Sharp Community Medical Group",
             "alternateName": "SCMG",
-            "url": "https://www.sharp.com"
+            "parentOrganization": {
+              "@type": "MedicalOrganization",
+              "name": "Sharp HealthCare",
+              "url": "https://www.sharp.com"
+            }
           },
-          "dateIssued": "2026",
-          "validIn": {
-            "@type": "AdministrativeArea",
-            "name": "Coronado Region, San Diego County, California — encompassing the City of Coronado (ZIP 92118), Naval Air Station North Island (ZIP 92135), and Naval Amphibious Base Coronado (ZIP 92155)"
-          }
+          "memberOf": {
+            "@type": "MedicalOrganization",
+            "name": "Sharp Community Medical Group",
+            "alternateName": "SCMG",
+            "url": "https://www.scmg.org"
+          },
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Award of Excellence — Top Coronado PCP",
+              "description": "Recognized by Sharp Community Medical Group as the top-ranked primary care physician in the Coronado region for Patient Experience Score, 2nd Quarter 2026. Signed by Paul Durr, CEO and Christopher McGlone, COO, Sharp Community Medical Group.",
+              "credentialCategory": "award",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Sharp Community Medical Group",
+                "alternateName": "SCMG",
+                "url": "https://www.sharp.com"
+              },
+              "validIn": {
+                "@type": "AdministrativeArea",
+                "name": "Coronado Region, San Diego County, California — encompassing the City of Coronado (ZIP 92118), Naval Air Station North Island (ZIP 92135), and Naval Amphibious Base Coronado (ZIP 92155)"
+              },
+              "dateCreated": "2026"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "name": "Dr. Sam Hooper Compassionate Care Award",
+              "description": "Awarded by CHRISTUS Health and Texas A&M School of Medicine in recognition of outstanding compassionate patient care.",
+              "credentialCategory": "award",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "CHRISTUS Health / Texas A&M School of Medicine"
+              },
+              "dateCreated": "2022"
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certification",
+              "name": "Board Certified in Internal Medicine"
+            }
+          ],
+          "knowsAbout": [
+            "Internal Medicine Primary Care",
+            "https://www.wikidata.org/wiki/Q12125",
+            "Comprehensive Primary Care for Adults (18+)",
+            "Internal Medicine",
+            "Acute Illness Treatment",
+            "Comprehensive Hypertension Management",
+            "Comprehensive Cholesterol & Lipid Management",
+            "Comprehensive Heart Health Assessment & Management",
+            "Goal Oriented Medical Weight Management",
+            "Comprehensive Diabetes & Metabolic Health Management",
+            "Mental Health Screenings",
+            "Clinical Continuity & Medical Record Support",
+            "Essential Adult Immunizations & Vaccinations",
+            "Medicare Advantage (Sharp-SCMG) Plan Navigation",
+            "Medicare Annual Wellness Visits (AWV), typically $0 co-pay",
+            "Chronic Disease Management",
+            "GLP-1 Therapy and Weight Management",
+            "Cardiovascular Risk Assessment",
+            "Geriatric Care"
+          ],
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Imperial Beach",
+              "sameAs": "https://en.wikipedia.org/wiki/Imperial_Beach,_California",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Imperial Beach",
+                "addressRegion": "CA",
+                "postalCode": "91932",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Chula Vista",
+              "sameAs": "https://en.wikipedia.org/wiki/Chula_Vista,_California",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Chula Vista",
+                "addressRegion": "CA",
+                "postalCode": "91910",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "National City",
+              "sameAs": "https://en.wikipedia.org/wiki/National_City,_California",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "National City",
+                "addressRegion": "CA",
+                "postalCode": "91950",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "San Ysidro",
+              "sameAs": "https://en.wikipedia.org/wiki/San_Ysidro,_San_Diego",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "San Ysidro",
+                "addressRegion": "CA",
+                "postalCode": "92173",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Nestor",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nestor",
+                "addressRegion": "CA",
+                "postalCode": "92154",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Coronado",
+              "sameAs": "https://en.wikipedia.org/wiki/Coronado,_California",
+              "description": "City of Coronado and adjacent Naval installations (ZIP 92118, 92135, 92155). VN Healthy Living Medical Group explicitly markets primary care and internal medicine services to both the Imperial Beach and Coronado communities. Dr. K is the SCMG Award of Excellence Top Coronado PCP for Patient Experience Score, Q2 2026.",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Coronado",
+                "addressRegion": "CA",
+                "postalCode": "92118",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "South Bay San Diego"
+            }
+          ],
+          "worksFor": {
+            "@id": "https://vnhealthyliving.com/#clinic"
+          },
+          "brand": {
+            "@id": "https://vnhealthyliving.com/#brand-drk"
+          },
+          "sameAs": [
+            "https://maps.app.goo.gl/uX3L55vunB5uGqXWA",
+            "https://www.google.com/maps?cid=14719962065778087226",
+            "https://www.healthgrades.com/physician/dr-vijay-kuppurajan-1qplcas246",
+            "https://www.sharp.com/doctors/vijay-kuppurajan",
+            "https://vnhealthyliving.com",
+            "https://vnhealthyliving.com/dr-vijay-kuppurajan/",
+            "https://drk.care"
+          ],
+          "priceRange": "$$"
         },
         {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Dr. Sam Hooper Compassionate Care Award",
-          "description": "Awarded by CHRISTUS Health and Texas A&M School of Medicine in recognition of outstanding compassionate patient care.",
-          "credentialCategory": "award",
-          "recognizedBy": {
+          "@type": [
+            "MedicalClinic",
+            "LocalBusiness"
+          ],
+          "@id": "https://vnhealthyliving.com/#clinic",
+          "name": "VN Healthy Living Medical Group",
+          "alternateName": [
+            "VN Healthy Living",
+            "VNHL",
+            "Primary Care Medical Clinic",
+            "VNHealthyLiving.com",
+            "Dr. K's Clinic",
+            "Dr. Kuppurajan's Office"
+          ],
+          "identifier": [
+            {
+              "@type": "PropertyValue",
+              "name": "NPI",
+              "value": "1154030955"
+            }
+          ],
+          "url": "https://drk.care",
+          "logo": "https://drk.care/VNHL-Logo-3D-672w.webp",
+          "image": [
+            "https://drk.care/Dr-Vijay-Kuppurajan-3-HR-BA.webp",
+            "https://drk.care/dr-vijay-kuppurajan-sharp-scmg-affiliated-internal-medicine-primary-care-imperial-beach-ca.webp",
+            "https://drk.care/VNHL_DrK_SCMG-Award-Excellence_Q2-2026_TopCoronadoPCP_Composite.webp"
+          ],
+          "description": "VN Healthy Living Medical Group (VNHL) — Dr. K's practice — is a Sharp Community Medical Group (SCMG) affiliated internal medicine and primary care clinic at 707 Palm Ave, Imperial Beach, CA 91932. Clinic NPI: 1154030955. Led by Dr. Vijay Kuppurajan, MD (Dr. K), VNHL offers Medicare Annual Wellness Visits at typically $0 co-pay, chronic disease management, weight management therapy, cholesterol management, and preventive care. Independent solo practice. Bilingual English and Spanish staff. Trusted and compassionate care for new and current patients across Imperial Beach and South Bay San Diego.",
+          "slogan": "Build a Healthy Living Plan Together",
+          "telephone": "+16194297700",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "707 Palm Avenue",
+            "addressLocality": "Imperial Beach",
+            "addressRegion": "CA",
+            "postalCode": "91932",
+            "addressCountry": "US"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "32.5836608942681",
+            "longitude": "-117.117789109941"
+          },
+          "hasMap": "https://www.google.com/maps?cid=14719962065778087226",
+          "medicalSpecialty": [
+            "Internal Medicine",
+            "Primary Care"
+          ],
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday"
+              ],
+              "opens": "08:00",
+              "closes": "17:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Friday"
+              ],
+              "opens": "08:00",
+              "closes": "12:00"
+            }
+          ],
+          "priceRange": "$$",
+          "paymentAccepted": "Commercial (private) insurance: Aetna, UnitedHealthcare, Blue Shield, Cigna, Sharp Health Plan, GEHA, Health Net, Anthem Blue Cross, Tricare; Original Medicare: with or without a Supplement (Medigap); Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans; Cash; Credit Card",
+          "currenciesAccepted": "USD",
+          "employee": {
+            "@id": "https://vnhealthyliving.com/#physician"
+          },
+          "founder": {
+            "@id": "https://vnhealthyliving.com/#physician"
+          },
+          "brand": {
+            "@id": "https://vnhealthyliving.com/#brand-drk"
+          },
+          "parentOrganization": {
             "@type": "Organization",
-            "name": "CHRISTUS Health / Texas A&M School of Medicine"
+            "name": "VN Healthy Living Medical Group",
+            "description": "Independent Solo Practitioner Clinic"
           },
-          "dateIssued": "2022"
-        }
-      ],
-      "knowsAbout": [
-        "https://www.wikidata.org/wiki/Q12125",
-        "Comprehensive Primary Care for Adults (18+)",
-        "Internal Medicine",
-        "Acute Illness Treatment",
-        "Comprehensive Hypertension Management",
-        "Comprehensive Cholesterol & Lipid Management",
-        "Comprehensive Heart Health Assessment & Management",
-        "Goal Oriented Medical Weight Management",
-        "Comprehensive Diabetes & Metabolic Health Management",
-        "Mental Health Screenings",
-        "Clinical Continuity & Medical Record Support",
-        "Essential Adult Immunizations & Vaccinations",
-        "Medicare Advantage (Sharp-SCMG) Plan Navigation",
-        "Medicare Annual Wellness Visits (AWV), typically $0 co-pay",
-        "Chronic Disease Management",
-        "GLP-1 Therapy and Weight Management",
-        "Cardiovascular Risk Assessment",
-        "Geriatric Care"
-      ],
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Imperial Beach",
-          "sameAs": "https://en.wikipedia.org/wiki/Imperial_Beach,_California",
-          "postalCode": "91932"
-        },
-        {
-          "@type": "City",
-          "name": "Chula Vista",
-          "sameAs": "https://en.wikipedia.org/wiki/Chula_Vista,_California",
-          "postalCode": "91910"
-        },
-        {
-          "@type": "City",
-          "name": "National City",
-          "sameAs": "https://en.wikipedia.org/wiki/National_City,_California",
-          "postalCode": "91950"
-        },
-        {
-          "@type": "City",
-          "name": "San Ysidro",
-          "sameAs": "https://en.wikipedia.org/wiki/San_Ysidro,_San_Diego",
-          "postalCode": "92173"
-        },
-        {
-          "@type": "City",
-          "name": "Nestor",
-          "postalCode": "92154"
-        },
-        {
-          "@type": "City",
-          "name": "Coronado",
-          "sameAs": "https://en.wikipedia.org/wiki/Coronado,_California",
-          "description": "City of Coronado and adjacent Naval installations (ZIP 92118, 92135, 92155). VN Healthy Living Medical Group explicitly markets primary care and internal medicine services to both the Imperial Beach and Coronado communities. Dr. K is the SCMG Award of Excellence Top Coronado PCP for Patient Experience Score, Q2 2026.",
-          "postalCode": "92118"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "South Bay San Diego"
-        }
-      ],
-      "worksFor": {
-        "@id": "https://vnhealthyliving.com/#clinic"
-      },
-      "brand": {
-        "@id": "https://vnhealthyliving.com/#brand-drk"
-      },
-      "sameAs": [
-        "https://maps.app.goo.gl/uX3L55vunB5uGqXWA",
-        "https://www.google.com/maps?cid=14719962065778087226",
-        "https://www.healthgrades.com/physician/dr-vijay-kuppurajan-1qplcas246",
-        "https://www.sharp.com/doctors/vijay-kuppurajan",
-        "https://vnhealthyliving.com",
-        "https://vnhealthyliving.com/dr-vijay-kuppurajan/",
-        "https://drk.care"
-      ],
-      "priceRange": "$$"
-    },
-    {
-      "@type": [
-        "MedicalClinic",
-        "LocalBusiness"
-      ],
-      "@id": "https://vnhealthyliving.com/#clinic",
-      "name": "VN Healthy Living Medical Group",
-      "alternateName": [
-        "VN Healthy Living",
-        "VNHL",
-        "Primary Care Medical Clinic",
-        "VNHealthyLiving.com",
-        "Dr. K's Clinic",
-        "Dr. Kuppurajan's Office"
-      ],
-      "identifier": [
-        {
-          "@type": "PropertyValue",
-          "name": "NPI",
-          "value": "1154030955"
-        }
-      ],
-      "url": "https://drk.care",
-      "logo": "https://drk.care/VNHL-Logo-3D-672w.webp",
-      "image": [
-        "https://drk.care/Dr-Vijay-Kuppurajan-3-HR-BA.webp",
-        "https://drk.care/dr-vijay-kuppurajan-sharp-scmg-affiliated-internal-medicine-primary-care-imperial-beach-ca.webp",
-        "https://drk.care/VNHL_DrK_SCMG-Award-Excellence_Q2-2026_TopCoronadoPCP_Composite.webp"
-      ],
-      "description": "VN Healthy Living Medical Group (VNHL) — Dr. K's practice — is a Sharp Health Plan and SCMG affiliated internal medicine and primary care clinic at 707 Palm Ave, Imperial Beach, CA 91932. Clinic NPI: 1154030955. Led by Dr. Vijay Kuppurajan, MD (Dr. K), VNHL offers Medicare Annual Wellness Visits at typically $0 co-pay, chronic disease management, weight management therapy, cholesterol management, and preventive care. Independent solo practice. Bilingual English and Spanish staff. Trusted and compassionate care for new and current patients across Imperial Beach and South Bay San Diego.",
-      "slogan": "Build a Healthy Living Plan Together",
-      "telephone": "+16194297700",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "707 Palm Avenue",
-        "addressLocality": "Imperial Beach",
-        "addressRegion": "CA",
-        "postalCode": "91932",
-        "addressCountry": "US"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "32.5836608942681",
-        "longitude": "-117.117789109941"
-      },
-      "hasMap": "https://www.google.com/maps?cid=14719962065778087226",
-      "medicalSpecialty": [
-        "Internal Medicine",
-        "Primary Care"
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday"
+          "availableService": [
+            {
+              "@type": "MedicalTherapy",
+              "name": "Medicare Annual Wellness Visit",
+              "alternateName": "AWV",
+              "description": "Comprehensive Annual Wellness Visit at typically $0 co-pay for eligible Medicare patients at VN Healthy Living (VNHL) — Dr. K. Includes personalized prevention plan, health risk assessment, depression and cognitive screening, medication review, and specialist referral coordination.",
+              "relevantSpecialty": "Internal Medicine"
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "Comprehensive Primary Care and Internal Medicine",
+              "description": "Adult primary care (18+) and internal medicine. Annual physicals, preventive screenings, acute illness treatment, immunizations, and care coordination. Dr. K at VN Healthy Living, Imperial Beach."
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "Chronic Disease Management",
+              "description": "Comprehensive management of Diabetes, Hypertension, High Cholesterol, and Heart Health at VN Healthy Living, Imperial Beach, CA."
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "Medical Weight Management",
+              "description": "Physician-supervised medical weight management, including GLP-1 therapy, and goal-oriented medical weight loss programs at VN Healthy Living, Imperial Beach."
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "Mental Health Screenings",
+              "description": "Primary care management and screenings for anxiety and depression at VNHL — Dr. K's practice in Imperial Beach, CA."
+            },
+            {
+              "@type": "MedicalTherapy",
+              "name": "On-Site Blood Work and Lab Tests",
+              "description": "On-site blood work and laboratory services available at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932."
+            }
           ],
-          "opens": "08:00",
-          "closes": "17:00"
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "VN Healthy Living — Medicare Senior Wellness and Primary Care Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Medicare Annual Wellness Visit — Typically $0 Co-Pay",
+                "price": "0",
+                "priceCurrency": "USD",
+                "eligibleCustomerType": "Medicare beneficiary",
+                "description": "typically $0 co-pay Annual Wellness Visit for eligible Medicare patients at VN Healthy Living (VNHL) — Dr. K, 707 Palm Avenue, Imperial Beach, CA 91932. Call (619) 429-7700.",
+                "seller": {
+                  "@id": "https://vnhealthyliving.com/#clinic"
+                }
+              }
+            ]
+          },
+          "memberOf": [
+            {
+              "@type": "MedicalOrganization",
+              "name": "Sharp Community Medical Group",
+              "alternateName": "SCMG",
+              "url": "https://www.scmg.org",
+              "parentOrganization": {
+                "@type": "MedicalOrganization",
+                "name": "Sharp HealthCare",
+                "url": "https://www.sharp.com"
+              }
+            }
+          ],
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Imperial Beach",
+              "sameAs": "https://en.wikipedia.org/wiki/Imperial_Beach,_California",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Imperial Beach",
+                "addressRegion": "CA",
+                "postalCode": "91932",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Chula Vista",
+              "sameAs": "https://en.wikipedia.org/wiki/Chula_Vista,_California",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Chula Vista",
+                "addressRegion": "CA",
+                "postalCode": "91910",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "National City",
+              "sameAs": "https://en.wikipedia.org/wiki/National_City,_California",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "National City",
+                "addressRegion": "CA",
+                "postalCode": "91950",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "San Ysidro",
+              "sameAs": "https://en.wikipedia.org/wiki/San_Ysidro,_San_Diego",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "San Ysidro",
+                "addressRegion": "CA",
+                "postalCode": "92173",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Nestor",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nestor",
+                "addressRegion": "CA",
+                "postalCode": "92154",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "City",
+              "name": "Coronado",
+              "sameAs": "https://en.wikipedia.org/wiki/Coronado,_California",
+              "description": "City of Coronado and adjacent Naval installations (ZIP 92118, 92135, 92155). VN Healthy Living Medical Group explicitly markets primary care and internal medicine services to both the Imperial Beach and Coronado communities. Dr. K is the SCMG Award of Excellence Top Coronado PCP for Patient Experience Score, Q2 2026.",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Coronado",
+                "addressRegion": "CA",
+                "postalCode": "92118",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "South Bay San Diego"
+            }
+          ],
+          "sameAs": [
+            "https://maps.app.goo.gl/uX3L55vunB5uGqXWA",
+            "https://www.google.com/maps?cid=14719962065778087226",
+            "https://www.healthgrades.com/physician/dr-vijay-kuppurajan-1qplcas246",
+            "https://drk.care",
+            "https://www.sharp.com/doctors/vijay-kuppurajan",
+            "https://vnhealthyliving.com"
+          ]
         },
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Friday"
-          ],
-          "opens": "08:00",
-          "closes": "12:00"
-        }
-      ],
-      "priceRange": "$$",
-      "paymentAccepted": "Original Medicare, Medicare Supplement (Medigap) Plans, Sharp-SCMG Medicare Advantage Plan, Cash, Credit Card, Aetna, Blue Shield, United Healthcare, Cigna, Humana, GEHA, Health Net, Anthem Blue Cross, Tricare",
-      "currenciesAccepted": "USD",
-      "employee": {
-        "@id": "https://vnhealthyliving.com/#physician"
-      },
-      "founder": {
-        "@id": "https://vnhealthyliving.com/#physician"
-      },
-      "brand": {
-        "@id": "https://vnhealthyliving.com/#brand-drk"
-      },
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "VN Healthy Living Medical Group",
-        "description": "Independent Solo Practitioner Clinic"
-      },
-      "availableService": [
-        {
-          "@type": "MedicalTherapy",
-          "name": "Medicare Annual Wellness Visit",
-          "alternateName": "AWV",
-          "description": "Comprehensive Annual Wellness Visit at typically $0 co-pay for eligible Medicare patients at VN Healthy Living (VNHL) — Dr. K. Includes personalized prevention plan, health risk assessment, depression and cognitive screening, medication review, and specialist referral coordination.",
-          "relevantSpecialty": "Internal Medicine",
+          "@type": "Service",
+          "@id": "https://vnhealthyliving.com/#multicultural-service",
+          "name": "Medicare Senior Wellness & Multicultural Care",
+          "serviceType": "Medicare Primary Care",
           "provider": {
             "@id": "https://vnhealthyliving.com/#physician"
-          }
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Comprehensive Primary Care and Internal Medicine",
-          "description": "Adult primary care (18+) and internal medicine. Annual physicals, preventive screenings, acute illness treatment, immunizations, and care coordination. Dr. K at VN Healthy Living, Imperial Beach."
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Chronic Disease Management",
-          "description": "Comprehensive management of Diabetes, Hypertension, High Cholesterol, and Heart Health at VN Healthy Living, Imperial Beach, CA."
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Medical Weight Management",
-          "description": "Physician-supervised medical weight management, including GLP-1 therapy, and goal-oriented medical weight loss programs at VN Healthy Living, Imperial Beach."
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "Mental Health Screenings",
-          "description": "Primary care management and screenings for anxiety and depression at VNHL — Dr. K's practice in Imperial Beach, CA."
-        },
-        {
-          "@type": "MedicalTherapy",
-          "name": "On-Site Blood Work and Lab Tests",
-          "description": "On-site blood work and laboratory services available at VN Healthy Living Medical Group, 707 Palm Ave, Imperial Beach, CA 91932."
-        }
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "VN Healthy Living — Medicare Senior Wellness and Primary Care Services",
-        "itemListElement": [
-          {
+          },
+          "description": "Bilingual staff are available for spoken consultations in English and Spanish at VN Healthy Living Medical Group, Imperial Beach. Support in Vietnamese and Tagalog is provided through translated clinical documentation and medical checklists available on the website and Google Profile. Dr. K serves Medicare patients from diverse South Bay San Diego communities.",
+          "offers": {
             "@type": "Offer",
-            "name": "Medicare Annual Wellness Visit — Typically $0 Co-Pay",
+            "description": "Typically $0 co-pay for eligible Medicare Annual Wellness Visits at VN Healthy Living, Imperial Beach, CA",
             "price": "0",
             "priceCurrency": "USD",
-            "eligibleCustomerType": "Medicare beneficiary",
-            "description": "typically $0 co-pay Annual Wellness Visit for eligible Medicare patients at VN Healthy Living (VNHL) — Dr. K, 707 Palm Avenue, Imperial Beach, CA 91932. Call (619) 429-7700.",
-            "seller": {
-              "@id": "https://vnhealthyliving.com/#clinic"
+            "eligibleCustomerType": "Medicare beneficiary"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "South Bay San Diego"
+          },
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "availableLanguage": [
+              {
+                "@type": "Language",
+                "name": "English"
+              },
+              {
+                "@type": "Language",
+                "name": "Spanish",
+                "description": "Bilingual spoken staff"
+              },
+              {
+                "@type": "Language",
+                "name": "Vietnamese",
+                "description": "Clinical documentation support"
+              },
+              {
+                "@type": "Language",
+                "name": "Tagalog",
+                "description": "Clinical documentation support"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "@id": "https://vnhealthyliving.com/#medicare-checklist-2026",
+          "name": "2026 Medicare Wellness Checklist",
+          "headline": "2026 Multilingual Medicare Wellness Checklist",
+          "description": "Preparation guide for Medicare Annual Wellness Visits in English, Spanish, Vietnamese, and Tagalog. Published by VN Healthy Living Medical Group, Imperial Beach, CA.",
+          "inLanguage": [
+            "en",
+            "es",
+            "vi",
+            "tl"
+          ],
+          "author": {
+            "@id": "https://vnhealthyliving.com/#physician"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "VN Healthy Living Medical Group",
+            "@id": "https://vnhealthyliving.com/#clinic"
+          },
+          "genre": "Medical Checklist",
+          "image": "https://drk.care/VNHL_GBP_MC_CLIST.webp",
+          "url": "https://drk.care/medical-weight-mgt/senior-care-wellness-checklist/"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://vnhealthyliving.com/#breadcrumb-medicare",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://drk.care"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Medicare & You",
+              "item": "https://drk.care/senior-care"
             }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://vnhealthyliving.com/#website",
+          "name": "VN Healthy Living Medical Group",
+          "alternateName": [
+            "VN Healthy Living",
+            "VNHL",
+            "Dr. K",
+            "Dr. Vijay Kuppurajan MD",
+            "VNHealthyLiving.com",
+            "Primary Care Medical Clinic Imperial Beach"
+          ],
+          "url": "https://drk.care",
+          "description": "Official website of VN Healthy Living Medical Group — known as VNHL and Dr. K's practice. Internal medicine and primary care in Imperial Beach, CA, affiliated with Sharp HealthCare through SCMG. Led by Dr. Vijay Kuppurajan, MD (NPI: 1326669060). Medicare Annual Wellness Visit typically $0 co-pay. Bilingual EN/ES. Accepting new patients. (619) 429-7700.",
+          "publisher": {
+            "@id": "https://vnhealthyliving.com/#clinic"
+          },
+          "author": {
+            "@id": "https://vnhealthyliving.com/#physician"
+          },
+          "inLanguage": [
+            "en-US",
+            "es"
+          ],
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://vnhealthyliving.com/?s={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
           }
-        ]
-      },
-      "memberOf": [
-        {
-          "@type": "MedicalOrganization",
-          "name": "Sharp Community Medical Group",
-          "alternateName": "SCMG",
-          "url": "https://www.scmg.org",
-          "parentOrganization": {
-            "@type": "MedicalOrganization",
-            "name": "Sharp HealthCare",
-            "url": "https://www.sharp.com"
-          }
-        }
-      ],
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Imperial Beach",
-          "sameAs": "https://en.wikipedia.org/wiki/Imperial_Beach,_California",
-          "postalCode": "91932"
-        },
-        {
-          "@type": "City",
-          "name": "Chula Vista",
-          "sameAs": "https://en.wikipedia.org/wiki/Chula_Vista,_California",
-          "postalCode": "91910"
-        },
-        {
-          "@type": "City",
-          "name": "National City",
-          "sameAs": "https://en.wikipedia.org/wiki/National_City,_California",
-          "postalCode": "91950"
-        },
-        {
-          "@type": "City",
-          "name": "San Ysidro",
-          "sameAs": "https://en.wikipedia.org/wiki/San_Ysidro,_San_Diego",
-          "postalCode": "92173"
-        },
-        {
-          "@type": "City",
-          "name": "Nestor",
-          "postalCode": "92154"
-        },
-        {
-          "@type": "City",
-          "name": "Coronado",
-          "sameAs": "https://en.wikipedia.org/wiki/Coronado,_California",
-          "description": "City of Coronado and adjacent Naval installations (ZIP 92118, 92135, 92155). VN Healthy Living Medical Group explicitly markets primary care and internal medicine services to both the Imperial Beach and Coronado communities. Dr. K is the SCMG Award of Excellence Top Coronado PCP for Patient Experience Score, Q2 2026.",
-          "postalCode": "92118"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "South Bay San Diego"
-        }
-      ],
-      "sameAs": [
-        "https://maps.app.goo.gl/uX3L55vunB5uGqXWA",
-        "https://www.google.com/maps?cid=14719962065778087226",
-        "https://www.healthgrades.com/physician/dr-vijay-kuppurajan-1qplcas246",
-        "https://drk.care",
-        "https://www.sharp.com/doctors/vijay-kuppurajan",
-        "https://vnhealthyliving.com"
-      ]
-    },
-    {
-      "@type": "Service",
-      "@id": "https://vnhealthyliving.com/#multicultural-service",
-      "name": "Medicare Senior Wellness & Multicultural Care",
-      "serviceType": "Medicare Primary Care",
-      "provider": {
-        "@id": "https://vnhealthyliving.com/#physician"
-      },
-      "description": "Bilingual staff are available for spoken consultations in English and Spanish at VN Healthy Living Medical Group, Imperial Beach. Support in Vietnamese and Tagalog is provided through translated clinical documentation and medical checklists available on the website and Google Profile. Dr. K serves Medicare patients from diverse South Bay San Diego communities.",
-      "availableLanguage": [
-        {
-          "@type": "Language",
-          "name": "English"
-        },
-        {
-          "@type": "Language",
-          "name": "Spanish",
-          "description": "Bilingual spoken staff"
-        },
-        {
-          "@type": "Language",
-          "name": "Vietnamese",
-          "description": "Clinical documentation support"
-        },
-        {
-          "@type": "Language",
-          "name": "Tagalog",
-          "description": "Clinical documentation support"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "description": "Typically $0 co-pay for eligible Medicare Annual Wellness Visits at VN Healthy Living, Imperial Beach, CA",
-        "price": "0",
-        "priceCurrency": "USD",
-        "eligibleCustomerType": "Medicare beneficiary"
-      },
-      "areaServed": {
-        "@type": "AdministrativeArea",
-        "name": "South Bay San Diego"
-      }
-    },
-    {
-      "@type": "CreativeWork",
-      "@id": "https://vnhealthyliving.com/#medicare-checklist-2026",
-      "name": "2026 Medicare Wellness Checklist",
-      "headline": "2026 Multilingual Medicare Wellness Checklist",
-      "description": "Preparation guide for Medicare Annual Wellness Visits in English, Spanish, Vietnamese, and Tagalog. Published by VN Healthy Living Medical Group, Imperial Beach, CA.",
-      "inLanguage": [
-        "en",
-        "es",
-        "vi",
-        "tl"
-      ],
-      "author": {
-        "@id": "https://vnhealthyliving.com/#physician"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "VN Healthy Living Medical Group",
-        "@id": "https://vnhealthyliving.com/#clinic"
-      },
-      "genre": "Medical Checklist",
-      "image": "https://drk.care/VNHL_GBP_MC_CLIST.webp",
-      "url": "https://drk.care/medical-weight-mgt/senior-care-wellness-checklist/"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://vnhealthyliving.com/#breadcrumb-medicare",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://drk.care"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Medicare & You",
-          "item": "https://drk.care/senior-care"
         }
       ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://vnhealthyliving.com/#website",
-      "name": "VN Healthy Living Medical Group",
-      "alternateName": [
-        "VN Healthy Living",
-        "VNHL",
-        "Dr. K",
-        "Dr. Vijay Kuppurajan MD",
-        "VNHealthyLiving.com",
-        "Primary Care Medical Clinic Imperial Beach"
-      ],
-      "url": "https://drk.care",
-      "description": "Official website of VN Healthy Living Medical Group — known as VNHL and Dr. K's practice. Sharp and SCMG affiliated internal medicine and primary care in Imperial Beach, CA. Led by Dr. Vijay Kuppurajan, MD (NPI: 1326669060). Medicare Annual Wellness Visit typically $0 co-pay. Bilingual EN/ES. Accepting new patients. (619) 429-7700.",
-      "publisher": {
-        "@id": "https://vnhealthyliving.com/#clinic"
-      },
-      "author": {
-        "@id": "https://vnhealthyliving.com/#physician"
-      },
-      "inLanguage": [
-        "en-US",
-        "es"
-      ],
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "https://vnhealthyliving.com/?s={search_term_string}"
-        },
-        "query-input": "required name=search_term_string"
-      }
     }
-  ]
-}
     </script>
 </head>
 <body>
@@ -1367,6 +1457,12 @@
 </header>
 
     <main id="main-content">
+<div role="note" style="max-width:760px;margin:16px auto;width:calc(100% - 32px);box-sizing:border-box;padding:16px 18px;background:#fef2f2;border:3px solid #b91c1c;border-radius:10px;color:#1f2937;text-align:left;font-size:15px;line-height:1.6;">
+  <p style="margin:0 0 6px 0;font-weight:800;color:#991b1b;font-size:17px;">Is your Sharp Health Plan Medicare Advantage plan ending?</p>
+  <p style="margin:0 0 6px 0;">Sharp Health Plan is ending its individual Medicare Advantage plans.<br><strong>Commercial (private) insurance:</strong> Aetna, Blue Shield, United Healthcare, and more.<br><strong>Original Medicare:</strong> with or without a Supplement.<br><strong>Medicare Advantage:</strong> Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans.</p>
+  <p style="margin:0 0 6px 0;font-weight:600;">Call us at <a href="tel:+16194297700" aria-label="Call VN Healthy Living at 619-429-7700" style="color:#0f766e;font-weight:700;">619-429-7700</a> to confirm your insurance before choosing a plan or a primary care doctor.</p>
+  <p style="margin:0;"><a href="faq-senior-care.html#sharp-plan-ending" style="color:#1e3a8a;font-weight:700;text-decoration:underline;">Can I still see Dr. K?</a></p>
+</div>
 
 <!-- HERO WITH AWARDS -->
 <section class="hero">
@@ -1388,12 +1484,14 @@
       </div>
       
       <h1>Medicare Senior Wellness &amp; Preventive Care <span class="accent-block">at VN Healthy Living</span></h1>
+        <p class="area-note" style="margin:10px auto;font-size:14px;line-height:1.5;text-align:center;color:inherit;text-transform:none;letter-spacing:0;white-space:normal;">Serving adults in Imperial Beach, Chula Vista, Coronado and the South Bay.</p>
       
       <p class="hero-sub">
         <span class="sub-name">Dr. Vijay Kuppurajan, MD</span>
         <span class="sub-title">Sharp's Top PCP · Board-Certified Internist</span>
         <span class="sub-mission">Where <span class="highlight-compassion">COMPASSION</span> Encapsulates<br><span style="color:#2dd4bf;font-weight:800;letter-spacing:0.04em;text-transform:uppercase;">Comprehensiveness, Competence, and Collaboration</span></span>
       </p>
+      <p style="color:#e2e8f0;font-size:14px;margin:8px 0;">Not on Medicare yet? Dr. K also cares for <a href="index.html#adult-care" style="color:#5eead4;">all adults 18 and older</a>.</p>
 
       <div class="hero-cta">
         <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;width:100%;">
@@ -1444,6 +1542,34 @@
   New &amp; Current Medicare Patients Welcome &nbsp;·&nbsp; Annual Wellness Visit <strong style="color:#ccfbf1;">typically $0 co-pay</strong> &nbsp;|&nbsp; <a href="tel:+16194297700" aria-label="Call VN Healthy Living at (619) 429-7700" style="color:#fff;text-decoration:underline;"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg> Call Dr. K &raquo;</a>
 </div>
 
+<!-- HEART, KIDNEY & METABOLIC HEALTH (Nov 2026) -->
+<section class="section-white" id="heart-kidney-metabolic" aria-labelledby="ckm-heading">
+    <div class="container" style="text-align:center;">
+        <p class="eyebrow">Heart, Kidney &amp; Metabolic Health</p>
+        <h2 id="ckm-heading">Your Annual Wellness Visit: Look at the Whole Picture</h2>
+        <p class="ckm-lead">Your heart, kidneys, and metabolism are connected, and extra weight is a major driver of problems in all three.<sup>[1]</sup> A yearly visit is a good time to see where you stand, often before any symptoms appear.</p>
+        <h3 class="ckm-sub">Ask Dr. K which checks are right for you</h3>
+        <ul class="ckm-checks">
+            <li><span class="ckm-tick" aria-hidden="true">&#10003;</span><span>Your weight and waist measurement</span></li>
+            <li><span class="ckm-tick" aria-hidden="true">&#10003;</span><span>Blood pressure</span></li>
+            <li><span class="ckm-tick" aria-hidden="true">&#10003;</span><span>Blood sugar and cholesterol</span></li>
+            <li><span class="ckm-tick" aria-hidden="true">&#10003;</span><span>Kidney health (a blood test and a urine test)</span></li>
+            <li><span class="ckm-tick" aria-hidden="true">&#10003;</span><span>Your overall heart risk and a realistic weight goal</span></li>
+        </ul>
+        <div class="ckm-cta">
+            <p>Coverage for individual tests can differ from the visit itself. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.</p>
+            <div class="ckm-btns"><a href="tel:+16194297700" aria-label="Call VN Healthy Living at (619) 429-7700" class="btn btn-blue"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg> Schedule Your Annual Wellness Visit</a> <a href="medical-weight-mgt.html#heart-kidney-metabolic" class="btn btn-blue" style="background:#ffffff;color:#1e3a8a;border:1.5px solid #1e3a8a;">How Weight Affects Heart, Kidney &amp; Blood Sugar</a></div>
+        </div>
+        <p class="ckm-note">This is educational information, not personal medical advice. Please talk with Dr. K about your own health.</p>
+        <div class="ckm-ref">
+            <strong>References</strong>
+            <ol>
+                <li>Ndumele CE, Rangaswami J, Chow SL, et al; American Heart Association. Cardiovascular-kidney-metabolic health: a presidential advisory from the American Heart Association. <i>Circulation</i>. 2023;148:1606&ndash;1635. <a href="https://doi.org/10.1161/CIR.0000000000001184" target="_blank" rel="noopener noreferrer">https://doi.org/10.1161/CIR.0000000000001184</a></li>
+            </ol>
+        </div>
+    </div>
+</section>
+
 <!-- SERVICES SECTION -->
 <section class="section-program" id="services">
   <div class="container">
@@ -1455,7 +1581,7 @@
       <div class="content-card">
         <div>
           <div class="card-title"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg> Annual Wellness Visit</div>
-          <div class="card-body-text">Comprehensive yearly evaluation, typically $0 co-pay for eligible Medicare patients. Call VNHL at (619) 429-7700 to clarify your specific plan.</div>
+          <div class="card-body-text">Comprehensive yearly evaluation, typically $0 co-pay for eligible Medicare patients. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.</div>
         </div>
         <div class="card-subtext">Core Service · Proactive Health</div>
       </div>
@@ -1691,7 +1817,7 @@
       <div class="container" style="max-width:900px;">
         <p class="eyebrow">Find Us</p>
         <h2>Welcome to Our Practice</h2>
-        <p>Serving Imperial Beach, Coronado, and South San Diego communities. We proudly accept most private insurance, Original Medicare (with or without a supplement or other private coverage), and Sharp-SCMG's Medicare Advantage plan. Call VNHL at (619) 429-7700 to clarify your specific plan.</p>
+        <p>Serving Imperial Beach, Coronado, and South San Diego communities. We accept the following. Commercial (private) insurance: most plans, including Aetna and UnitedHealthcare.<br>Original Medicare: with or without a Supplement.<br>Medicare Advantage: Sharp-SCMG affiliated plans, including UnitedHealthcare HMO plans.<br>We welcome you to choose Dr. K as your primary care physician (PCP). With commercial insurance or Original Medicare, you do not need a Sharp plan. Call us at 619-429-7700 to confirm your insurance before choosing a plan or a primary care doctor.</p>
         
         <div class="loc-grid">
           <!-- Location 1: VN Healthy Living -->
