@@ -1806,18 +1806,18 @@
         
         <div class="loc-grid">
           <!-- Location 1: VN Healthy Living -->
-          <div class="loc-block addr-block" id="loc-1-btn" onclick="switchLocation(1)" style="border: 2px solid #2563eb;">
+          <div class="loc-block addr-block" id="loc-1-btn" style="border: 2px solid #2563eb;">
             <h3>Address &amp; Parking</h3>
             <div class="contact-row-consistent">
               <span class="icon-red"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg></span>
-              <a href="#map-section-anchor" onclick="event.stopPropagation(); switchLocation(1);" style="font-size: clamp(12px, 3.6vw, 13px); color: var(--dark); text-decoration: none; min-width: 0;">707 Palm Ave, Imperial Beach, CA 91932</a>
+              <a href="#map-section-anchor" style="font-size: clamp(12px, 3.6vw, 13px); color: var(--dark); text-decoration: none; min-width: 0;">707 Palm Ave, Imperial Beach, CA 91932</a>
             </div>
             <p style="font-size:12px; color:#1e40af; margin-left:24px; line-height:1.6;">Next to Hampton Inn &amp; Suites (Corner of Palm Ave &amp; 7th)<br><strong><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg> ADA Compliant · Free On-Site Parking</strong></p>
           <div class="qr-row qr-desk"><img src="QR-LOC-VNHL-short-alternative.webp" width="96" height="96" loading="lazy" decoding="async" alt="QR code. Scan with your phone camera to open VN Healthy Living, 707 Palm Ave, on the map."><span>Scan with your phone for directions</span></div>
           </div>
           
           <!-- Location 2: Hours, Phone & Transit -->
-          <div class="loc-block hours-block" id="loc-2-btn" onclick="switchLocation(2)" style="border: 2px solid transparent;">
+          <div class="loc-block hours-block" id="loc-2-btn" style="border: 2px solid transparent;">
             <h3>Phone, Hours &amp; Transit</h3>
             <div class="contact-row-consistent">
               <span class="icon-red"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg></span>
@@ -1919,7 +1919,7 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e)
 window.addEventListener('load',function(){f.addEventListener('focus',load);});})();
 </script>
 <script>
-document.querySelectorAll('.loc-block[onclick]').forEach(function(e){e.setAttribute('role','button');e.setAttribute('tabindex','0');e.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();e.click();}});});
+document.querySelectorAll('.loc-block').forEach(function(e){var n=e.id==='loc-2-btn'?2:1;e.addEventListener('click',function(){switchLocation(n);});e.setAttribute('role','button');e.setAttribute('tabindex','0');e.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();e.click();}});});var a=document.querySelector('#loc-1-btn a[href="#map-section-anchor"]');if(a){a.addEventListener('click',function(ev){ev.stopPropagation();switchLocation(1);});}
 </script>
     <script src="vnhl-webmcp.js" defer></script>
 </body>

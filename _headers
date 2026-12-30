@@ -3,19 +3,21 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
-  Content-Security-Policy: frame-ancestors 'self'
+  # script-src = the only scripts allowed to run: this site's own files, Google Analytics, and the small inline scripts in the pages (each matched by its fingerprint).
+  # If ANY inline <script> in a page is edited (including the Analytics ID), its fingerprint changes and it is blocked until the matching sha256 below is replaced.
+  Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'; script-src 'self' 'sha256-E5O/HrsKIVVgOuFvYVRmzlZgnGvi0R/dmTEURJGgLQQ=' 'sha256-Y98AMirGBI46mam/q42tMRifdM9zLrTxucEX2InnK9c=' 'sha256-Tk1LCvZCiQgSwKS3Y5d+mq0A+paTjNZ/WrTmrwjXZaw=' 'sha256-cMUbowZUTX9KxwEyBGkmKdno4n5653GhXaIWie6gpvo=' 'sha256-q14NakFB5/b86bD5BVamaF6lfbFHxP2Psar5ux/EVsA=' 'sha256-23DBn/eIeRhQdYtkHAd7TtkCvgnkZsqWfzBArTaWdyM=' 'sha256-lnzeH9s9jE7U4vwdhbc0y7ZXKPJEtx7+Fhv+IdC4ozI=' 'sha256-UuhOaKxiNu+RMFpJbqFjHvf78NoBNQvQdskxnmk+XAU=' https://www.googletagmanager.com https://www.google-analytics.com
   Referrer-Policy: strict-origin-when-cross-origin
   Cross-Origin-Opener-Policy: same-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
 
 /*.webp
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 /*.png
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 /vnhl-webmcp.js
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800
 
 /llms.txt
   Content-Type: text/plain; charset=utf-8
@@ -28,3 +30,5 @@
 /*.md
   Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=3600
+
+# NOTE: images are cached for one year. When you replace an image, give the new file a NEW file name (for example add -v2) and update the page.
